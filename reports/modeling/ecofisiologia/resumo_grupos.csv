@@ -1,0 +1,8 @@
+grupo,nome_grupo,melhor_cenario,melhor_configuracao,melhor_modelo,rmse_basico_pareado_kg_ha,rmse_ecofisiologico_kg_ha,r2_ecofisiologico,delta_rmse_pareado_kg_ha,comparacoes_com_melhora,comparacoes_com_piora,comparacoes_sem_alteracao
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,ridge,753.81285,799.01217,0.34318,45.19931999999994,12,12,0
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,ridge,753.81285,774.87976,0.382256,21.066910000000007,5,19,0
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,ridge,753.81285,810.766953,0.323712,56.95410299999992,3,21,0
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,svr_rbf,838.902143,868.558366,0.223864,29.656222999999954,11,13,0
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,ridge,753.81285,743.165271,0.431788,-10.647579000000064,23,1,0
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,ridge,753.81285,751.158647,0.419499,-2.6542030000000523,20,4,0
+todos,Todos os grupos,safra_completa,clima_ano_municipio,ridge,799.925602,843.709146,0.267639,43.783544000000006,13,11,0

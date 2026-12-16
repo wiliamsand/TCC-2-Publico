@@ -1,0 +1,15 @@
+arquivo,municipio,latitude_manual,longitude_manual,latitude_centroide,longitude_centroide,centroide_dentro_municipio,distancia_manual_centroide_km,serie_alterada,parametros_alterados,dias_diferentes_t2m,dias_diferentes_t2m_max,dias_diferentes_t2m_min,dias_diferentes_prectotcorr,dias_diferentes_rh2m,dias_diferentes_allsky_sfc_sw_dwn
+boa_vista_do_cadeado,Boa Vista do Cadeado,-28.576375,-53.81458611,-28.65603076,-53.83755511,True,9.11,False,,0,0,0,0,0,0
+boa_vista_do_incra,Boa Vista do Incra,-28.81894722,-53.38716944,-28.86521182,-53.46149296,True,8.882,True,"T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M",8713,8727,8754,6789,8756,0
+colorado,Colorado,-28.52640278,-52.99345278,-28.47241227,-52.99135327,True,5.987,False,,0,0,0,0,0,0
+cruz_alta,Cruz Alta,-28.64527222,-53.60525556,-28.70294195,-53.56255074,True,7.634,False,,0,0,0,0,0,0
+fortaleza_dos_valos,Fortaleza dos Valos,-28.79621389,-53.2265,-28.89509642,-53.27581971,True,11.97,False,,0,0,0,0,0,0
+ibiruba,Ibirubá,-28.63082778,-53.09566389,-28.59495707,-53.17234913,True,8.488,False,,0,0,0,0,0,0
+lagoa_dos_tres_cantos,Lagoa dos Três Cantos,-28.56840278,-52.85877222,-28.57094691,-52.83413883,True,2.427,False,,0,0,0,0,0,0
+nao_me_toque,Não-Me-Toque,-28.46006944,-52.82096111,-28.45939702,-52.82493232,True,0.396,False,,0,0,0,0,0,0
+quinze_de_novembro,Quinze de Novembro,-28.74193611,-53.09346944,-28.7569131,-53.11688568,True,2.826,True,"T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M",8693,8696,8710,6858,8743,0
+saldanha_marinho,Saldanha Marinho,-28.39610833,-53.09524444,-28.38676875,-53.09441574,True,1.038,False,,0,0,0,0,0,0
+salto_do_jacui,Salto do Jacuí,-29.08938611,-53.21144167,-29.06825912,-53.25426002,True,4.782,False,,0,0,0,0,0,0
+santa_barbara_do_sul,Santa Bárbara do Sul,-28.36715556,-53.25298056,-28.3737784,-53.2844881,True,3.174,False,,0,0,0,0,0,0
+selbach,Selbach,-28.63132778,-52.95197222,-28.66859124,-52.97862252,True,4.883,False,,0,0,0,0,0,0
+tapera,Tapera,-28.62303889,-52.87118889,-28.66137414,-52.86156765,True,4.352,False,,0,0,0,0,0,0

@@ -1,0 +1,218 @@
+{
+  "fonte_coordenadas": "centroides",
+  "endpoint": "https://power.larc.nasa.gov/api/temporal/daily/point",
+  "comunidade": "AG",
+  "parametros": [
+    "T2M",
+    "T2M_MAX",
+    "T2M_MIN",
+    "PRECTOTCORR",
+    "RH2M",
+    "ALLSKY_SFC_SW_DWN"
+  ],
+  "data_inicial": "20000501",
+  "data_final": "20240430",
+  "inicio_download_utc": "2026-09-07T18:38:19.902934+00:00",
+  "fim_download_utc": "2026-09-07T18:38:59.785073+00:00",
+  "quantidade_esperada": 14,
+  "quantidade_concluida": 14,
+  "erros": [],
+  "arquivos": [
+    {
+      "arquivo": "boa_vista_do_cadeado.csv",
+      "municipio": "Boa Vista do Cadeado",
+      "latitude_solicitada": -28.65603076,
+      "longitude_solicitada": -53.83755511,
+      "geometria_retornada": [
+        -53.838,
+        -28.656,
+        377.23
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "1c08888f78f20a9bbf08b662d58fc6fd091b7f625ae86f32564bc818841828f1"
+    },
+    {
+      "arquivo": "boa_vista_do_incra.csv",
+      "municipio": "Boa Vista do Incra",
+      "latitude_solicitada": -28.86521182,
+      "longitude_solicitada": -53.46149296,
+      "geometria_retornada": [
+        -53.461,
+        -28.865,
+        388.57
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "261652ba668fb6027fc504b926a10a7f0c381983ab129bc9abfdd825e8fb1dc3"
+    },
+    {
+      "arquivo": "colorado.csv",
+      "municipio": "Colorado",
+      "latitude_solicitada": -28.47241227,
+      "longitude_solicitada": -52.99135327,
+      "geometria_retornada": [
+        -52.991,
+        -28.472,
+        453.88
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "341ba78d29bb223a1f18a86a101981cdf0b1828b95a11cba998279884c8816da"
+    },
+    {
+      "arquivo": "cruz_alta.csv",
+      "municipio": "Cruz Alta",
+      "latitude_solicitada": -28.70294195,
+      "longitude_solicitada": -53.56255074,
+      "geometria_retornada": [
+        -53.563,
+        -28.703,
+        377.23
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "1c08888f78f20a9bbf08b662d58fc6fd091b7f625ae86f32564bc818841828f1"
+    },
+    {
+      "arquivo": "fortaleza_dos_valos.csv",
+      "municipio": "Fortaleza dos Valos",
+      "latitude_solicitada": -28.89509642,
+      "longitude_solicitada": -53.27581971,
+      "geometria_retornada": [
+        -53.276,
+        -28.895,
+        369.02
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "6b3fdb07fe90827e286ecd392ab5c95af5968c212d6570f6f1b33c347bde71ca"
+    },
+    {
+      "arquivo": "ibiruba.csv",
+      "municipio": "Ibirubá",
+      "latitude_solicitada": -28.59495707,
+      "longitude_solicitada": -53.17234913,
+      "geometria_retornada": [
+        -53.172,
+        -28.595,
+        453.88
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "14285a4f5a3598f2ec030c2520d8a09c050a9d9c5219ebc4370a94c7deb20177"
+    },
+    {
+      "arquivo": "lagoa_dos_tres_cantos.csv",
+      "municipio": "Lagoa dos Três Cantos",
+      "latitude_solicitada": -28.57094691,
+      "longitude_solicitada": -52.83413883,
+      "geometria_retornada": [
+        -52.834,
+        -28.571,
+        453.88
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "341ba78d29bb223a1f18a86a101981cdf0b1828b95a11cba998279884c8816da"
+    },
+    {
+      "arquivo": "nao_me_toque.csv",
+      "municipio": "Não-Me-Toque",
+      "latitude_solicitada": -28.45939702,
+      "longitude_solicitada": -52.82493232,
+      "geometria_retornada": [
+        -52.825,
+        -28.459,
+        453.88
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "341ba78d29bb223a1f18a86a101981cdf0b1828b95a11cba998279884c8816da"
+    },
+    {
+      "arquivo": "quinze_de_novembro.csv",
+      "municipio": "Quinze de Novembro",
+      "latitude_solicitada": -28.7569131,
+      "longitude_solicitada": -53.11688568,
+      "geometria_retornada": [
+        -53.117,
+        -28.757,
+        369.02
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "6b3fdb07fe90827e286ecd392ab5c95af5968c212d6570f6f1b33c347bde71ca"
+    },
+    {
+      "arquivo": "saldanha_marinho.csv",
+      "municipio": "Saldanha Marinho",
+      "latitude_solicitada": -28.38676875,
+      "longitude_solicitada": -53.09441574,
+      "geometria_retornada": [
+        -53.094,
+        -28.387,
+        453.88
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "14285a4f5a3598f2ec030c2520d8a09c050a9d9c5219ebc4370a94c7deb20177"
+    },
+    {
+      "arquivo": "salto_do_jacui.csv",
+      "municipio": "Salto do Jacuí",
+      "latitude_solicitada": -29.06825912,
+      "longitude_solicitada": -53.25426002,
+      "geometria_retornada": [
+        -53.254,
+        -29.068,
+        369.02
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "fa1a3325bd4c3d9e18a9e046f252295e4f72af4c333d99a188e7d44b3d2bd63f"
+    },
+    {
+      "arquivo": "santa_barbara_do_sul.csv",
+      "municipio": "Santa Bárbara do Sul",
+      "latitude_solicitada": -28.3737784,
+      "longitude_solicitada": -53.2844881,
+      "geometria_retornada": [
+        -53.284,
+        -28.374,
+        453.88
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "14285a4f5a3598f2ec030c2520d8a09c050a9d9c5219ebc4370a94c7deb20177"
+    },
+    {
+      "arquivo": "selbach.csv",
+      "municipio": "Selbach",
+      "latitude_solicitada": -28.66859124,
+      "longitude_solicitada": -52.97862252,
+      "geometria_retornada": [
+        -52.979,
+        -28.669,
+        453.88
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "341ba78d29bb223a1f18a86a101981cdf0b1828b95a11cba998279884c8816da"
+    },
+    {
+      "arquivo": "tapera.csv",
+      "municipio": "Tapera",
+      "latitude_solicitada": -28.66137414,
+      "longitude_solicitada": -52.86156765,
+      "geometria_retornada": [
+        -52.862,
+        -28.661,
+        453.88
+      ],
+      "titulo_resposta": "NASA/POWER Source Native Resolution Daily Data",
+      "linhas": 8766,
+      "sha256": "341ba78d29bb223a1f18a86a101981cdf0b1828b95a11cba998279884c8816da"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+cenario,modelo,n_previsoes,rmse_kg_ha,r2
+ate_fevereiro,media_municipal,168,1130.495617,-0.314854
+ate_fevereiro,media_regional,168,1149.699082,-0.359904
+ate_fevereiro,tendencia_municipal,168,1133.749539,-0.322434
+ate_fevereiro,tendencia_regional,168,1152.898806,-0.367484
+ate_janeiro,media_municipal,168,1130.495617,-0.314854
+ate_janeiro,media_regional,168,1149.699082,-0.359904
+ate_janeiro,tendencia_municipal,168,1133.749539,-0.322434
+ate_janeiro,tendencia_regional,168,1152.898806,-0.367484
+safra_completa,media_municipal,168,1130.495617,-0.314854
+safra_completa,media_regional,168,1149.699082,-0.359904
+safra_completa,tendencia_municipal,168,1133.749539,-0.322434
+safra_completa,tendencia_regional,168,1152.898806,-0.367484

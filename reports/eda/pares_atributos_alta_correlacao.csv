@@ -1,0 +1,16 @@
+cenario,atributo_1,atributo_2,correlacao_pearson,correlacao_absoluta
+ate_fevereiro,t2m_media_jun,t2m_min_media_jun,0.980421,0.980421
+ate_fevereiro,t2m_media_jul,t2m_min_media_jul,0.977681,0.977681
+ate_fevereiro,t2m_media_ago,t2m_min_media_ago,0.977104,0.977104
+ate_fevereiro,t2m_media_set,t2m_min_media_set,0.963450,0.963450
+ate_fevereiro,t2m_media_ago,t2m_max_media_ago,0.953116,0.953116
+ate_janeiro,t2m_media_jun,t2m_min_media_jun,0.980421,0.980421
+ate_janeiro,t2m_media_jul,t2m_min_media_jul,0.977681,0.977681
+ate_janeiro,t2m_media_ago,t2m_min_media_ago,0.977104,0.977104
+ate_janeiro,t2m_media_set,t2m_min_media_set,0.963450,0.963450
+ate_janeiro,t2m_media_ago,t2m_max_media_ago,0.953116,0.953116
+safra_completa,t2m_media_jun,t2m_min_media_jun,0.980421,0.980421
+safra_completa,t2m_media_jul,t2m_min_media_jul,0.977681,0.977681
+safra_completa,t2m_media_ago,t2m_min_media_ago,0.977104,0.977104
+safra_completa,t2m_media_set,t2m_min_media_set,0.963450,0.963450
+safra_completa,t2m_media_ago,t2m_max_media_ago,0.953116,0.953116

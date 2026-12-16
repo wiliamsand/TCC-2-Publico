@@ -1,0 +1,253 @@
+grupo,nome_grupo,cenario,configuracao,modelo,n_previsoes_basico,rmse_kg_ha_basico,r2_basico,n_previsoes_ecofisiologico,rmse_kg_ha_ecofisiologico,r2_ecofisiologico,delta_rmse_ecofisiologico_menos_basico_kg_ha,delta_r2_ecofisiologico_menos_basico,resultado_rmse_ecofisiologico
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,gradient_boosting,168,1016.696956,-0.063464,168,972.165118,0.027656,-44.53183799999999,0.09112,melhora
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,random_forest,168,934.820871,0.100924,168,884.612797,0.194907,-50.20807400000001,0.093983,melhora
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,ridge,168,753.81285,0.415389,168,799.01217,0.34318,45.19931999999994,-0.07220900000000002,piora
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,svr_rbf,168,838.902143,0.27596,168,863.089866,0.233606,24.187723000000005,-0.042353999999999975,piora
+precipitacao,Precipitação,ate_fevereiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,ate_fevereiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,ate_fevereiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,ate_fevereiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,ate_fevereiro,somente_clima,gradient_boosting,168,1057.987613,-0.151598,168,1003.803897,-0.036663,-54.183716000000004,0.11493500000000001,melhora
+precipitacao,Precipitação,ate_fevereiro,somente_clima,random_forest,168,951.430291,0.068691,168,910.373215,0.147334,-41.05707600000005,0.07864299999999999,melhora
+precipitacao,Precipitação,ate_fevereiro,somente_clima,ridge,168,869.861919,0.221533,168,1016.901335,-0.063892,147.03941600000007,-0.28542500000000004,piora
+precipitacao,Precipitação,ate_fevereiro,somente_clima,svr_rbf,168,927.153954,0.115611,168,902.843243,0.161381,-24.31071099999997,0.04576999999999999,melhora
+precipitacao,Precipitação,ate_janeiro,clima_ano_municipio,gradient_boosting,168,1001.435571,-0.031777,168,975.853642,0.020264,-25.581928999999946,0.052041000000000004,melhora
+precipitacao,Precipitação,ate_janeiro,clima_ano_municipio,random_forest,168,950.583192,0.070349,168,896.078598,0.173901,-54.504594,0.103552,melhora
+precipitacao,Precipitação,ate_janeiro,clima_ano_municipio,ridge,168,773.907024,0.383806,168,863.930289,0.232113,90.02326500000004,-0.15169299999999997,piora
+precipitacao,Precipitação,ate_janeiro,clima_ano_municipio,svr_rbf,168,896.217389,0.173645,168,897.15197,0.171921,0.9345809999999801,-0.0017240000000000033,piora
+precipitacao,Precipitação,ate_janeiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,ate_janeiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,ate_janeiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,ate_janeiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,ate_janeiro,somente_clima,gradient_boosting,168,1015.395563,-0.060743,168,1044.797078,-0.123062,29.401515000000018,-0.062319000000000006,piora
+precipitacao,Precipitação,ate_janeiro,somente_clima,random_forest,168,972.459719,0.027067,168,944.421165,0.082362,-28.038553999999976,0.055295000000000004,melhora
+precipitacao,Precipitação,ate_janeiro,somente_clima,ridge,168,783.997158,0.367634,168,879.411907,0.204346,95.41474900000003,-0.16328800000000002,piora
+precipitacao,Precipitação,ate_janeiro,somente_clima,svr_rbf,168,970.56155,0.030861,168,928.802874,0.112462,-41.75867600000004,0.081601,melhora
+precipitacao,Precipitação,safra_completa,clima_ano_municipio,gradient_boosting,168,998.973527,-0.02671,168,940.109684,0.090722,-58.863842999999974,0.117432,melhora
+precipitacao,Precipitação,safra_completa,clima_ano_municipio,random_forest,168,939.852301,0.09122,168,911.84819,0.144569,-28.004110999999966,0.05334900000000001,melhora
+precipitacao,Precipitação,safra_completa,clima_ano_municipio,ridge,168,799.925602,0.341677,168,850.969648,0.25498,51.04404599999998,-0.08669700000000002,piora
+precipitacao,Precipitação,safra_completa,clima_ano_municipio,svr_rbf,168,912.990378,0.142425,168,938.612255,0.093616,25.62187700000004,-0.04880899999999999,piora
+precipitacao,Precipitação,safra_completa,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,safra_completa,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,safra_completa,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,safra_completa,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+precipitacao,Precipitação,safra_completa,somente_clima,gradient_boosting,168,1051.362349,-0.13722,168,1053.809836,-0.142521,2.44748699999991,-0.005301,piora
+precipitacao,Precipitação,safra_completa,somente_clima,random_forest,168,976.559981,0.018845,168,962.965684,0.045971,-13.594296999999983,0.027125999999999997,melhora
+precipitacao,Precipitação,safra_completa,somente_clima,ridge,168,978.749974,0.014439,168,1000.882669,-0.030638,22.132695000000012,-0.045077,piora
+precipitacao,Precipitação,safra_completa,somente_clima,svr_rbf,168,941.017913,0.088964,168,952.290208,0.067007,11.272294999999986,-0.021957000000000004,piora
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,gradient_boosting,168,1016.696956,-0.063464,168,1014.323641,-0.058505,-2.373315000000048,0.004959000000000005,melhora
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,random_forest,168,934.820871,0.100924,168,914.59568,0.139406,-20.225190999999995,0.038482,melhora
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,ridge,168,753.81285,0.415389,168,774.87976,0.382256,21.066910000000007,-0.033133000000000024,piora
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,svr_rbf,168,838.902143,0.27596,168,863.203579,0.233405,24.301435999999967,-0.04255499999999998,piora
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,somente_clima,gradient_boosting,168,1057.987613,-0.151598,168,1047.418007,-0.128703,-10.569606000000022,0.022895,melhora
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,somente_clima,random_forest,168,951.430291,0.068691,168,967.314678,0.037335,15.884386999999947,-0.031356,piora
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,somente_clima,ridge,168,869.861919,0.221533,168,900.635021,0.165479,30.773102000000108,-0.05605400000000002,piora
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,somente_clima,svr_rbf,168,927.153954,0.115611,168,954.20551,0.06325,27.051556000000005,-0.052361000000000005,piora
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,clima_ano_municipio,gradient_boosting,168,1001.435571,-0.031777,168,1014.614655,-0.059112,13.179083999999989,-0.027334999999999998,piora
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,clima_ano_municipio,random_forest,168,950.583192,0.070349,168,983.752867,0.004338,33.169674999999984,-0.066011,piora
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,clima_ano_municipio,ridge,168,773.907024,0.383806,168,834.101829,0.284223,60.194804999999974,-0.09958299999999998,piora
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,clima_ano_municipio,svr_rbf,168,896.217389,0.173645,168,923.720016,0.12215,27.50262699999996,-0.051495,piora
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,somente_clima,gradient_boosting,168,1015.395563,-0.060743,168,1053.82752,-0.14256,38.43195700000001,-0.081817,piora
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,somente_clima,random_forest,168,972.459719,0.027067,168,999.688195,-0.028179,27.228476,-0.055246,piora
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,somente_clima,ridge,168,783.997158,0.367634,168,864.067014,0.23187,80.06985599999996,-0.13576400000000002,piora
+deficiencia_hidrica,Deficiência hídrica,ate_janeiro,somente_clima,svr_rbf,168,970.56155,0.030861,168,995.195628,-0.018959,24.634078000000045,-0.04982,piora
+deficiencia_hidrica,Deficiência hídrica,safra_completa,clima_ano_municipio,gradient_boosting,168,998.973527,-0.02671,168,987.874497,-0.004022,-11.09902999999997,0.022688,melhora
+deficiencia_hidrica,Deficiência hídrica,safra_completa,clima_ano_municipio,random_forest,168,939.852301,0.09122,168,959.044499,0.053725,19.192197999999962,-0.037494999999999994,piora
+deficiencia_hidrica,Deficiência hídrica,safra_completa,clima_ano_municipio,ridge,168,799.925602,0.341677,168,908.575106,0.150699,108.64950399999998,-0.190978,piora
+deficiencia_hidrica,Deficiência hídrica,safra_completa,clima_ano_municipio,svr_rbf,168,912.990378,0.142425,168,939.437657,0.092021,26.44727899999998,-0.05040399999999999,piora
+deficiencia_hidrica,Deficiência hídrica,safra_completa,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,safra_completa,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,safra_completa,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,safra_completa,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+deficiencia_hidrica,Deficiência hídrica,safra_completa,somente_clima,gradient_boosting,168,1051.362349,-0.13722,168,1052.981508,-0.140726,1.6191590000000815,-0.0035059999999999814,piora
+deficiencia_hidrica,Deficiência hídrica,safra_completa,somente_clima,random_forest,168,976.559981,0.018845,168,974.4456,0.023089,-2.1143809999999803,0.004243999999999998,melhora
+deficiencia_hidrica,Deficiência hídrica,safra_completa,somente_clima,ridge,168,978.749974,0.014439,168,994.011955,-0.016537,15.261980999999992,-0.030976,piora
+deficiencia_hidrica,Deficiência hídrica,safra_completa,somente_clima,svr_rbf,168,941.017913,0.088964,168,961.461881,0.048949,20.443967999999927,-0.040015,piora
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,gradient_boosting,168,1016.696956,-0.063464,168,1035.593278,-0.103363,18.896322000000055,-0.03989899999999999,piora
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,random_forest,168,934.820871,0.100924,168,934.022549,0.102459,-0.7983219999999847,0.0015349999999999947,melhora
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,ridge,168,753.81285,0.415389,168,810.766953,0.323712,56.95410299999992,-0.09167700000000001,piora
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,svr_rbf,168,838.902143,0.27596,168,907.038842,0.153569,68.13669900000002,-0.12239099999999997,piora
+excesso_hidrico,Excesso hídrico,ate_fevereiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,ate_fevereiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,ate_fevereiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,ate_fevereiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,ate_fevereiro,somente_clima,gradient_boosting,168,1057.987613,-0.151598,168,1102.372323,-0.250249,44.38471000000004,-0.09865099999999999,piora
+excesso_hidrico,Excesso hídrico,ate_fevereiro,somente_clima,random_forest,168,951.430291,0.068691,168,957.481098,0.056808,6.050806999999963,-0.011883000000000005,piora
+excesso_hidrico,Excesso hídrico,ate_fevereiro,somente_clima,ridge,168,869.861919,0.221533,168,892.765399,0.179999,22.90348000000006,-0.041534000000000015,piora
+excesso_hidrico,Excesso hídrico,ate_fevereiro,somente_clima,svr_rbf,168,927.153954,0.115611,168,945.635421,0.080001,18.481466999999952,-0.03561,piora
+excesso_hidrico,Excesso hídrico,ate_janeiro,clima_ano_municipio,gradient_boosting,168,1001.435571,-0.031777,168,1020.180799,-0.070765,18.745227999999997,-0.038987999999999995,piora
+excesso_hidrico,Excesso hídrico,ate_janeiro,clima_ano_municipio,random_forest,168,950.583192,0.070349,168,969.137192,0.033704,18.553999999999974,-0.036645,piora
+excesso_hidrico,Excesso hídrico,ate_janeiro,clima_ano_municipio,ridge,168,773.907024,0.383806,168,991.42434,-0.011251,217.51731600000005,-0.395057,piora
+excesso_hidrico,Excesso hídrico,ate_janeiro,clima_ano_municipio,svr_rbf,168,896.217389,0.173645,168,936.002165,0.09865,39.784775999999965,-0.07499499999999999,piora
+excesso_hidrico,Excesso hídrico,ate_janeiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,ate_janeiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,ate_janeiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,ate_janeiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,ate_janeiro,somente_clima,gradient_boosting,168,1015.395563,-0.060743,168,1068.017766,-0.173537,52.6222029999999,-0.112794,piora
+excesso_hidrico,Excesso hídrico,ate_janeiro,somente_clima,random_forest,168,972.459719,0.027067,168,997.146393,-0.022958,24.68667400000004,-0.050025,piora
+excesso_hidrico,Excesso hídrico,ate_janeiro,somente_clima,ridge,168,783.997158,0.367634,168,888.260061,0.188254,104.26290299999994,-0.17938,piora
+excesso_hidrico,Excesso hídrico,ate_janeiro,somente_clima,svr_rbf,168,970.56155,0.030861,168,984.044938,0.003747,13.48338799999999,-0.027114,piora
+excesso_hidrico,Excesso hídrico,safra_completa,clima_ano_municipio,gradient_boosting,168,998.973527,-0.02671,168,998.992622,-0.026749,0.01909499999999298,-3.899999999999737e-05,piora
+excesso_hidrico,Excesso hídrico,safra_completa,clima_ano_municipio,random_forest,168,939.852301,0.09122,168,964.756686,0.042419,24.904384999999934,-0.048801,piora
+excesso_hidrico,Excesso hídrico,safra_completa,clima_ano_municipio,ridge,168,799.925602,0.341677,168,859.057194,0.240752,59.131591999999955,-0.10092500000000001,piora
+excesso_hidrico,Excesso hídrico,safra_completa,clima_ano_municipio,svr_rbf,168,912.990378,0.142425,168,933.054879,0.104317,20.064501000000064,-0.038108,piora
+excesso_hidrico,Excesso hídrico,safra_completa,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,safra_completa,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,safra_completa,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,safra_completa,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+excesso_hidrico,Excesso hídrico,safra_completa,somente_clima,gradient_boosting,168,1051.362349,-0.13722,168,1062.08432,-0.160534,10.72197099999994,-0.023314,piora
+excesso_hidrico,Excesso hídrico,safra_completa,somente_clima,random_forest,168,976.559981,0.018845,168,973.194393,0.025596,-3.3655880000000025,0.006751,melhora
+excesso_hidrico,Excesso hídrico,safra_completa,somente_clima,ridge,168,978.749974,0.014439,168,910.972351,0.146212,-67.77762299999995,0.131773,melhora
+excesso_hidrico,Excesso hídrico,safra_completa,somente_clima,svr_rbf,168,941.017913,0.088964,168,949.866482,0.07175,8.848568999999998,-0.017214000000000007,piora
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,gradient_boosting,168,1016.696956,-0.063464,168,956.96377,0.057827,-59.733186000000046,0.12129100000000001,melhora
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,random_forest,168,934.820871,0.100924,168,892.406772,0.180657,-42.414098999999965,0.07973300000000001,melhora
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,ridge,168,753.81285,0.415389,168,912.353298,0.143621,158.54044799999997,-0.271768,piora
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,svr_rbf,168,838.902143,0.27596,168,868.558366,0.223864,29.656222999999954,-0.052095999999999976,piora
+temperatura,Temperatura,ate_fevereiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+temperatura,Temperatura,ate_fevereiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+temperatura,Temperatura,ate_fevereiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+temperatura,Temperatura,ate_fevereiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+temperatura,Temperatura,ate_fevereiro,somente_clima,gradient_boosting,168,1057.987613,-0.151598,168,1023.106408,-0.076915,-34.88120500000002,0.07468300000000001,melhora
+temperatura,Temperatura,ate_fevereiro,somente_clima,random_forest,168,951.430291,0.068691,168,942.719021,0.085667,-8.711270000000013,0.01697599999999999,melhora
+temperatura,Temperatura,ate_fevereiro,somente_clima,ridge,168,869.861919,0.221533,168,911.336145,0.14553,41.474226000000044,-0.07600300000000001,piora
+temperatura,Temperatura,ate_fevereiro,somente_clima,svr_rbf,168,927.153954,0.115611,168,960.393606,0.051061,33.23965199999998,-0.06455,piora
+temperatura,Temperatura,ate_janeiro,clima_ano_municipio,gradient_boosting,168,1001.435571,-0.031777,168,907.753961,0.152234,-93.68160999999998,0.184011,melhora
+temperatura,Temperatura,ate_janeiro,clima_ano_municipio,random_forest,168,950.583192,0.070349,168,923.654205,0.122275,-26.928987000000006,0.051926,melhora
+temperatura,Temperatura,ate_janeiro,clima_ano_municipio,ridge,168,773.907024,0.383806,168,878.866147,0.205333,104.95912299999998,-0.178473,piora
+temperatura,Temperatura,ate_janeiro,clima_ano_municipio,svr_rbf,168,896.217389,0.173645,168,934.304161,0.101917,38.086771999999996,-0.071728,piora
+temperatura,Temperatura,ate_janeiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+temperatura,Temperatura,ate_janeiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+temperatura,Temperatura,ate_janeiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+temperatura,Temperatura,ate_janeiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+temperatura,Temperatura,ate_janeiro,somente_clima,gradient_boosting,168,1015.395563,-0.060743,168,990.004136,-0.008356,-25.39142700000002,0.052386999999999996,melhora
+temperatura,Temperatura,ate_janeiro,somente_clima,random_forest,168,972.459719,0.027067,168,977.5201,0.016915,5.060381000000007,-0.010152000000000001,piora
+temperatura,Temperatura,ate_janeiro,somente_clima,ridge,168,783.997158,0.367634,168,886.479794,0.191505,102.48263599999996,-0.176129,piora
+temperatura,Temperatura,ate_janeiro,somente_clima,svr_rbf,168,970.56155,0.030861,168,979.068856,0.013797,8.507305999999971,-0.017064,piora
+temperatura,Temperatura,safra_completa,clima_ano_municipio,gradient_boosting,168,998.973527,-0.02671,168,939.045733,0.092779,-59.92779399999995,0.119489,melhora
+temperatura,Temperatura,safra_completa,clima_ano_municipio,random_forest,168,939.852301,0.09122,168,927.997624,0.114,-11.854677000000038,0.02278000000000001,melhora
+temperatura,Temperatura,safra_completa,clima_ano_municipio,ridge,168,799.925602,0.341677,168,927.585919,0.114786,127.66031699999996,-0.226891,piora
+temperatura,Temperatura,safra_completa,clima_ano_municipio,svr_rbf,168,912.990378,0.142425,168,924.062314,0.121499,11.07193600000005,-0.020926,piora
+temperatura,Temperatura,safra_completa,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+temperatura,Temperatura,safra_completa,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+temperatura,Temperatura,safra_completa,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+temperatura,Temperatura,safra_completa,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+temperatura,Temperatura,safra_completa,somente_clima,gradient_boosting,168,1051.362349,-0.13722,168,997.157417,-0.02298,-54.204931999999985,0.11424000000000001,melhora
+temperatura,Temperatura,safra_completa,somente_clima,random_forest,168,976.559981,0.018845,168,968.831591,0.034313,-7.72838999999999,0.015468000000000003,melhora
+temperatura,Temperatura,safra_completa,somente_clima,ridge,168,978.749974,0.014439,168,1045.104646,-0.123723,66.35467200000005,-0.138162,piora
+temperatura,Temperatura,safra_completa,somente_clima,svr_rbf,168,941.017913,0.088964,168,944.34344,0.082513,3.3255269999999655,-0.006450999999999998,piora
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,gradient_boosting,168,1016.696956,-0.063464,168,929.176381,0.111748,-87.52057500000001,0.175212,melhora
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,random_forest,168,934.820871,0.100924,168,891.781475,0.181805,-43.03939600000001,0.080881,melhora
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,ridge,168,753.81285,0.415389,168,743.165271,0.431788,-10.647579000000064,0.016398999999999997,melhora
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,svr_rbf,168,838.902143,0.27596,168,825.649334,0.298656,-13.25280900000007,0.022695999999999994,melhora
+radiacao_solar,Radiação solar,ate_fevereiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,ate_fevereiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,ate_fevereiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,ate_fevereiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,ate_fevereiro,somente_clima,gradient_boosting,168,1057.987613,-0.151598,168,1042.17657,-0.117435,-15.811042999999927,0.03416300000000001,melhora
+radiacao_solar,Radiação solar,ate_fevereiro,somente_clima,random_forest,168,951.430291,0.068691,168,935.248611,0.100101,-16.18168000000003,0.031409999999999993,melhora
+radiacao_solar,Radiação solar,ate_fevereiro,somente_clima,ridge,168,869.861919,0.221533,168,855.517594,0.246995,-14.344324999999913,0.025461999999999985,melhora
+radiacao_solar,Radiação solar,ate_fevereiro,somente_clima,svr_rbf,168,927.153954,0.115611,168,909.679114,0.148634,-17.474839999999972,0.03302299999999998,melhora
+radiacao_solar,Radiação solar,ate_janeiro,clima_ano_municipio,gradient_boosting,168,1001.435571,-0.031777,168,930.07985,0.11002,-71.35572100000002,0.141797,melhora
+radiacao_solar,Radiação solar,ate_janeiro,clima_ano_municipio,random_forest,168,950.583192,0.070349,168,931.323039,0.107639,-19.26015300000006,0.037290000000000004,melhora
+radiacao_solar,Radiação solar,ate_janeiro,clima_ano_municipio,ridge,168,773.907024,0.383806,168,772.399126,0.386205,-1.5078979999999547,0.00239900000000004,melhora
+radiacao_solar,Radiação solar,ate_janeiro,clima_ano_municipio,svr_rbf,168,896.217389,0.173645,168,877.328755,0.208111,-18.888634000000025,0.034466,melhora
+radiacao_solar,Radiação solar,ate_janeiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,ate_janeiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,ate_janeiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,ate_janeiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,ate_janeiro,somente_clima,gradient_boosting,168,1015.395563,-0.060743,168,997.310759,-0.023295,-18.084804000000076,0.037447999999999995,melhora
+radiacao_solar,Radiação solar,ate_janeiro,somente_clima,random_forest,168,972.459719,0.027067,168,966.15709,0.039637,-6.302628999999911,0.012569999999999998,melhora
+radiacao_solar,Radiação solar,ate_janeiro,somente_clima,ridge,168,783.997158,0.367634,168,775.28021,0.381618,-8.716948000000002,0.013983999999999996,melhora
+radiacao_solar,Radiação solar,ate_janeiro,somente_clima,svr_rbf,168,970.56155,0.030861,168,937.765951,0.09525,-32.79559900000004,0.064389,melhora
+radiacao_solar,Radiação solar,safra_completa,clima_ano_municipio,gradient_boosting,168,998.973527,-0.02671,168,917.868213,0.133237,-81.10531400000002,0.159947,melhora
+radiacao_solar,Radiação solar,safra_completa,clima_ano_municipio,random_forest,168,939.852301,0.09122,168,945.444124,0.080373,5.591822999999977,-0.010846999999999996,piora
+radiacao_solar,Radiação solar,safra_completa,clima_ano_municipio,ridge,168,799.925602,0.341677,168,788.957673,0.359606,-10.967929000000026,0.017928999999999973,melhora
+radiacao_solar,Radiação solar,safra_completa,clima_ano_municipio,svr_rbf,168,912.990378,0.142425,168,908.299657,0.151214,-4.6907209999999395,0.008788999999999991,melhora
+radiacao_solar,Radiação solar,safra_completa,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,safra_completa,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,safra_completa,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,safra_completa,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+radiacao_solar,Radiação solar,safra_completa,somente_clima,gradient_boosting,168,1051.362349,-0.13722,168,1039.470625,-0.11164,-11.891724000000067,0.025580000000000006,melhora
+radiacao_solar,Radiação solar,safra_completa,somente_clima,random_forest,168,976.559981,0.018845,168,943.824172,0.083522,-32.73580900000002,0.064677,melhora
+radiacao_solar,Radiação solar,safra_completa,somente_clima,ridge,168,978.749974,0.014439,168,965.704794,0.040536,-13.04517999999996,0.026097000000000002,melhora
+radiacao_solar,Radiação solar,safra_completa,somente_clima,svr_rbf,168,941.017913,0.088964,168,932.35192,0.105666,-8.665993000000071,0.016701999999999995,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,gradient_boosting,168,1016.696956,-0.063464,168,936.975534,0.096774,-79.72142199999996,0.160238,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,random_forest,168,934.820871,0.100924,168,882.015274,0.199628,-52.805597000000034,0.098704,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,ridge,168,753.81285,0.415389,168,751.158647,0.419499,-2.6542030000000523,0.0041100000000000025,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,svr_rbf,168,838.902143,0.27596,168,844.709201,0.265902,5.807057999999984,-0.010057999999999956,piora
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,somente_clima,gradient_boosting,168,1057.987613,-0.151598,168,1014.678204,-0.059245,-43.30940899999996,0.09235300000000002,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,somente_clima,random_forest,168,951.430291,0.068691,168,927.591526,0.114776,-23.838764999999967,0.046085,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,somente_clima,ridge,168,869.861919,0.221533,168,861.005994,0.237303,-8.855924999999957,0.01576999999999998,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,somente_clima,svr_rbf,168,927.153954,0.115611,168,917.076553,0.134731,-10.077401000000009,0.019119999999999984,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,clima_ano_municipio,gradient_boosting,168,1001.435571,-0.031777,168,862.576715,0.234518,-138.85885599999995,0.266295,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,clima_ano_municipio,random_forest,168,950.583192,0.070349,168,906.124391,0.155275,-44.45880100000011,0.084926,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,clima_ano_municipio,ridge,168,773.907024,0.383806,168,777.374035,0.378273,3.4670110000000705,-0.005532999999999955,piora
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,clima_ano_municipio,svr_rbf,168,896.217389,0.173645,168,906.22158,0.155094,10.004190999999992,-0.018550999999999984,piora
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,somente_clima,gradient_boosting,168,1015.395563,-0.060743,168,997.150128,-0.022965,-18.245435000000043,0.037778,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,somente_clima,random_forest,168,972.459719,0.027067,168,954.750745,0.062179,-17.7089739999999,0.035112,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,somente_clima,ridge,168,783.997158,0.367634,168,777.104383,0.378704,-6.892775000000029,0.011069999999999969,melhora
+coeficiente_fototermico,Coeficiente fototérmico,ate_janeiro,somente_clima,svr_rbf,168,970.56155,0.030861,168,953.921782,0.063807,-16.639768000000004,0.032946,melhora
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,clima_ano_municipio,gradient_boosting,168,998.973527,-0.02671,168,926.126239,0.11757,-72.84728799999993,0.14428,melhora
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,clima_ano_municipio,random_forest,168,939.852301,0.09122,168,921.608178,0.126159,-18.24412300000006,0.034939,melhora
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,clima_ano_municipio,ridge,168,799.925602,0.341677,168,802.959255,0.336674,3.0336529999999584,-0.005003000000000035,piora
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,clima_ano_municipio,svr_rbf,168,912.990378,0.142425,168,910.738361,0.14665,-2.25201699999991,0.0042250000000000065,melhora
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,somente_clima,gradient_boosting,168,1051.362349,-0.13722,168,1004.610543,-0.03833,-46.75180599999999,0.09889,melhora
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,somente_clima,random_forest,168,976.559981,0.018845,168,924.044706,0.121532,-52.515274999999974,0.102687,melhora
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,somente_clima,ridge,168,978.749974,0.014439,168,950.456056,0.070597,-28.293917999999962,0.05615799999999999,melhora
+coeficiente_fototermico,Coeficiente fototérmico,safra_completa,somente_clima,svr_rbf,168,941.017913,0.088964,168,937.325087,0.0961,-3.692825999999968,0.0071360000000000035,melhora
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,gradient_boosting,168,1016.696956,-0.063464,168,880.687044,0.202037,-136.00991199999999,0.265501,melhora
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,random_forest,168,934.820871,0.100924,168,890.951938,0.183327,-43.86893299999997,0.08240299999999999,melhora
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,ridge,168,753.81285,0.415389,168,952.997261,0.065621,199.18441099999995,-0.349768,piora
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,svr_rbf,168,838.902143,0.27596,168,937.880166,0.095029,98.97802300000001,-0.18093099999999998,piora
+todos,Todos os grupos,ate_fevereiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+todos,Todos os grupos,ate_fevereiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+todos,Todos os grupos,ate_fevereiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+todos,Todos os grupos,ate_fevereiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+todos,Todos os grupos,ate_fevereiro,somente_clima,gradient_boosting,168,1057.987613,-0.151598,168,982.380082,0.007115,-75.607531,0.15871300000000002,melhora
+todos,Todos os grupos,ate_fevereiro,somente_clima,random_forest,168,951.430291,0.068691,168,907.527955,0.152656,-43.90233599999999,0.08396499999999998,melhora
+todos,Todos os grupos,ate_fevereiro,somente_clima,ridge,168,869.861919,0.221533,168,1035.661117,-0.103507,165.79919800000016,-0.32504,piora
+todos,Todos os grupos,ate_fevereiro,somente_clima,svr_rbf,168,927.153954,0.115611,168,953.11415,0.065392,25.960195999999996,-0.050219,piora
+todos,Todos os grupos,ate_janeiro,clima_ano_municipio,gradient_boosting,168,1001.435571,-0.031777,168,949.994439,0.0715,-51.441131999999925,0.103277,melhora
+todos,Todos os grupos,ate_janeiro,clima_ano_municipio,random_forest,168,950.583192,0.070349,168,885.154793,0.19392,-65.42839900000001,0.12357100000000001,melhora
+todos,Todos os grupos,ate_janeiro,clima_ano_municipio,ridge,168,773.907024,0.383806,168,1055.651812,-0.146519,281.7447880000001,-0.5303249999999999,piora
+todos,Todos os grupos,ate_janeiro,clima_ano_municipio,svr_rbf,168,896.217389,0.173645,168,934.279098,0.101965,38.06170899999995,-0.07168,piora
+todos,Todos os grupos,ate_janeiro,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+todos,Todos os grupos,ate_janeiro,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+todos,Todos os grupos,ate_janeiro,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+todos,Todos os grupos,ate_janeiro,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+todos,Todos os grupos,ate_janeiro,somente_clima,gradient_boosting,168,1015.395563,-0.060743,168,1003.587543,-0.036216,-11.808020000000056,0.024527,melhora
+todos,Todos os grupos,ate_janeiro,somente_clima,random_forest,168,972.459719,0.027067,168,909.692636,0.148609,-62.76708299999996,0.12154199999999998,melhora
+todos,Todos os grupos,ate_janeiro,somente_clima,ridge,168,783.997158,0.367634,168,1015.986707,-0.061979,231.989549,-0.429613,piora
+todos,Todos os grupos,ate_janeiro,somente_clima,svr_rbf,168,970.56155,0.030861,168,984.747663,0.002324,14.186112999999978,-0.028537,piora
+todos,Todos os grupos,safra_completa,clima_ano_municipio,gradient_boosting,168,998.973527,-0.02671,168,873.584573,0.214855,-125.38895400000001,0.241565,melhora
+todos,Todos os grupos,safra_completa,clima_ano_municipio,random_forest,168,939.852301,0.09122,168,882.990223,0.197857,-56.862078,0.10663700000000001,melhora
+todos,Todos os grupos,safra_completa,clima_ano_municipio,ridge,168,799.925602,0.341677,168,843.709146,0.267639,43.783544000000006,-0.07403799999999999,piora
+todos,Todos os grupos,safra_completa,clima_ano_municipio,svr_rbf,168,912.990378,0.142425,168,945.281419,0.08069,32.291041000000064,-0.061735,piora
+todos,Todos os grupos,safra_completa,somente_ano_municipio,gradient_boosting,168,1390.623098,-0.989567,168,1390.623098,-0.989567,0.0,0.0,sem_alteracao
+todos,Todos os grupos,safra_completa,somente_ano_municipio,random_forest,168,1148.259883,-0.356501,168,1148.259883,-0.356501,0.0,0.0,sem_alteracao
+todos,Todos os grupos,safra_completa,somente_ano_municipio,ridge,168,1128.271354,-0.309685,168,1128.271354,-0.309685,0.0,0.0,sem_alteracao
+todos,Todos os grupos,safra_completa,somente_ano_municipio,svr_rbf,168,1205.623975,-0.495421,168,1205.623975,-0.495421,0.0,0.0,sem_alteracao
+todos,Todos os grupos,safra_completa,somente_clima,gradient_boosting,168,1051.362349,-0.13722,168,973.129712,0.025726,-78.23263699999995,0.162946,melhora
+todos,Todos os grupos,safra_completa,somente_clima,random_forest,168,976.559981,0.018845,168,929.144679,0.111809,-47.415302,0.092964,melhora
+todos,Todos os grupos,safra_completa,somente_clima,ridge,168,978.749974,0.014439,168,960.195557,0.051452,-18.554416999999944,0.037013,melhora
+todos,Todos os grupos,safra_completa,somente_clima,svr_rbf,168,941.017913,0.088964,168,958.487259,0.054824,17.469345999999973,-0.034140000000000004,piora

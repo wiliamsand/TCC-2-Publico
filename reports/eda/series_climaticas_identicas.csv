@@ -1,0 +1,15 @@
+grupo,municipio,quantidade_no_grupo,municipios_com_serie_identica,compartilha_serie
+1,colorado,5,colorado; lagoa_dos_tres_cantos; nao_me_toque; selbach; tapera,True
+1,lagoa_dos_tres_cantos,5,colorado; lagoa_dos_tres_cantos; nao_me_toque; selbach; tapera,True
+1,nao_me_toque,5,colorado; lagoa_dos_tres_cantos; nao_me_toque; selbach; tapera,True
+1,selbach,5,colorado; lagoa_dos_tres_cantos; nao_me_toque; selbach; tapera,True
+1,tapera,5,colorado; lagoa_dos_tres_cantos; nao_me_toque; selbach; tapera,True
+2,ibiruba,4,ibiruba; quinze_de_novembro; saldanha_marinho; santa_barbara_do_sul,True
+2,quinze_de_novembro,4,ibiruba; quinze_de_novembro; saldanha_marinho; santa_barbara_do_sul,True
+2,saldanha_marinho,4,ibiruba; quinze_de_novembro; saldanha_marinho; santa_barbara_do_sul,True
+2,santa_barbara_do_sul,4,ibiruba; quinze_de_novembro; saldanha_marinho; santa_barbara_do_sul,True
+3,boa_vista_do_cadeado,2,boa_vista_do_cadeado; cruz_alta,True
+3,cruz_alta,2,boa_vista_do_cadeado; cruz_alta,True
+4,boa_vista_do_incra,2,boa_vista_do_incra; fortaleza_dos_valos,True
+4,fortaleza_dos_valos,2,boa_vista_do_incra; fortaleza_dos_valos,True
+5,salto_do_jacui,1,salto_do_jacui,False

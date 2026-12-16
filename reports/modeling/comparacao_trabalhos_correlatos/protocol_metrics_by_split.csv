@@ -1,0 +1,426 @@
+protocolo,nome_protocolo,trabalho,papel,entrada,fold,semente_rede,n_previsoes,rmse_kg_ha,r2,mape_percentual
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,1,7,14,409.50917339445806,-0.6591357422784874,10.34202721270645
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,1,42,14,455.7328424570059,-1.0548271914484442,11.850399571577128
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,1,2026,14,577.3349589128516,-2.2976940545151465,16.243827185371217
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,1,27182,14,448.8126532762224,-0.9928969130687204,11.79377111626132
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,1,31415,14,466.63838140079645,-1.154346540808156,12.63317600861642
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,2,7,14,386.743345956576,-3.796699533199046,12.581977715090174
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,2,42,14,388.05115645370824,-3.8291954028392334,12.011846928624541
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,2,2026,14,334.4208939147712,-2.5866055921956272,9.680537300683062
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,2,27182,14,450.8419129223381,-5.518465662232367,14.054125668388634
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,2,31415,14,681.2422998874856,-13.883327126058566,22.723188643514437
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,3,7,14,211.32025315764852,0.5275581031093396,5.224284650926198
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,3,42,14,210.6527134243278,0.5305381830209062,4.917713610772353
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,3,2026,14,269.8749171391585,0.22946706957904806,6.738206038155236
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,3,27182,14,185.25350647354685,0.6369227527628798,4.522704464667197
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,3,31415,14,189.4299735824805,0.6203673492371291,4.668173864084546
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,4,7,14,281.48008958150535,0.3719010603171359,5.491105128291011
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,4,42,14,271.88590304995734,0.41398857905946174,5.85923648282601
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,4,2026,14,353.868205401519,0.007305110006835314,8.823300384447888
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,4,27182,14,283.9299109867166,0.3609203455693053,6.148500791355427
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,4,31415,14,280.89843900915355,0.3744941861401935,6.304062960804963
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,5,7,14,506.21271461888165,-2.656185720514675,12.08037667000437
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,5,42,14,526.9546771636252,-2.961947140217561,12.676649602134296
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,5,2026,14,576.8645341991171,-3.747990356606463,13.902077982534824
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,5,27182,14,565.6447493029626,-3.565093425578147,13.497943931031875
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,5,31415,14,638.0566062301667,-4.808721690440969,14.500575443979198
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,6,7,14,498.1597966994778,-2.7051311724536773,11.815253681390542
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,6,42,14,474.5246811080898,-2.3618927059642214,11.237667425159671
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,6,2026,14,485.0035890965045,-2.5120132185437183,11.472250178540875
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,6,27182,14,551.2626756899904,-3.5371528930305995,13.319579743953714
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,6,31415,14,500.96735440190804,-2.747012041877107,11.957941934028156
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,7,7,14,217.51462226006956,0.10069525228910758,5.086957929873568
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,7,42,14,321.63263403947394,-0.9663018430132582,7.332429535978709
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,7,2026,14,270.22463559678704,-0.38796927091628186,6.33755680085109
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,7,27182,14,404.19779610108935,-2.105402181591748,9.356146369535068
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,7,31415,14,325.28425864486235,-1.0112037295410277,7.8078087590608
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,8,7,14,859.7349951934546,-2.457641769361057,57.608680886684574
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,8,42,14,1210.8515749216992,-5.8585547234783375,82.39869141696254
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,8,2026,14,799.6660498095198,-1.9913560093517022,52.96313208036012
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,8,27182,14,1119.5828980408369,-4.863585982285077,75.87487860098595
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,8,31415,14,1098.5654685785294,-4.645503402267022,74.22152282738205
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,9,7,14,530.8510600880168,-2.2407050406256297,12.470891734423413
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,9,42,14,583.8265912170457,-2.919781600906862,13.501009727245687
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,9,2026,14,398.97761427453594,-0.8305904185442765,8.907318592032535
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,9,27182,14,364.4221441198695,-0.5272271805858244,8.102320803313484
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,9,31415,14,752.5548842989898,-5.512841128208656,17.887507463707465
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,10,7,14,719.6270654369114,-2.199568942921917,62.24572779380548
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,10,42,14,1174.5774355075596,-7.523928568687568,101.58088847716522
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,10,2026,14,1276.6665720077347,-9.070046333072048,114.12426719259746
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,10,27182,14,1566.2552787156178,-14.156593049641996,139.06191102594622
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,10,31415,14,893.4055170133186,-3.931440014011354,77.5829208644999
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,11,7,14,774.634228478921,-1.0824488476304155,48.9607581997887
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,11,42,14,1001.0958826044837,-2.4780220143228027,64.56140473699773
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,11,2026,14,582.5008880714499,-0.177535909063133,36.23373794781636
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,11,27182,14,435.0525629494688,0.3431526695704208,26.904168086658597
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,11,31415,14,1042.5834689066955,-2.772268918380979,67.29337750285147
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,12,7,14,353.6097587029176,-0.14092308608492332,7.208416340040204
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,12,42,14,369.62341704023413,-0.24659918728868324,7.537971721847852
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,12,2026,14,339.29036330020165,-0.050390859136496546,8.032544463949703
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,12,27182,14,313.9021297588399,0.10092399157985199,6.16707977366228
+temporal_expansivo,Temporal expansivo (referência controlada),Este TCC,teste externo,clima_ano_municipio,12,31415,14,328.30711809321235,0.01651332103648584,7.087776840915898
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,1,7,14,504.9169491175592,-1.5222872726476675,13.469788730862652
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,1,42,14,429.68822890584977,-0.8266761683558839,11.29358144531299
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,1,2026,14,472.51275650031357,-1.208928838409426,12.3240462902801
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,1,27182,14,407.9096729522987,-0.6462002291610756,10.549072110826197
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,1,31415,14,420.92756242608573,-0.7529493932797773,11.036612778242866
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,2,7,14,675.397157373477,-13.629021268830511,23.037727179138475
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,2,42,14,757.5448782910167,-17.404056042128392,26.122881426049844
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,2,2026,14,825.6810468852138,-20.863588551843876,28.280177748718152
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,2,27182,14,666.017493892527,-13.225517944384174,21.727397008802676
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,2,31415,14,1069.416400201765,-35.676720396634956,36.896733761870614
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,3,7,14,339.3385986465487,-0.21823952001749047,8.356740770037215
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,3,42,14,262.80097542567296,0.2693319696074925,6.471757716504253
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,3,2026,14,283.89490379666915,0.1473292737427676,6.887758066844273
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,3,27182,14,196.6285570081407,0.5909660612895451,4.47708638845918
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,3,31415,14,270.2226967717465,0.22747986507453455,6.465085238249751
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,4,7,14,394.16085967295925,-0.23162839251484924,9.92583958294367
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,4,42,14,454.80556974914373,-0.6397749526485106,11.454046573481508
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,4,2026,14,450.0875311224124,-0.6059301903460594,11.307434498981678
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,4,27182,14,395.50136461989945,-0.24001994824095552,9.68305967139123
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,4,31415,14,362.96351456981415,-0.044380230292754286,9.064872735422629
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,5,7,14,423.13376139825766,-1.5545682313824396,9.49820235643003
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,5,42,14,400.24356071218875,-1.285655941236644,9.111981206056239
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,5,2026,14,302.8884280092519,-0.30896342661688814,6.334724796400898
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,5,27182,14,373.44961541104254,-0.9898767734596341,7.959491438690391
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,5,31415,14,609.6769879906476,-4.3034900192885654,13.43636152207276
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,6,7,14,197.7390132316029,0.4162176477843267,4.177224957251933
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,6,42,14,318.4313417021578,-0.5139023056324661,6.233093059682948
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,6,2026,14,314.03634746695855,-0.47240089197071855,5.963505645744289
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,6,27182,14,270.82624106744606,-0.09508472433796622,4.763349541984459
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,6,31415,14,379.41778565160683,-1.1493226089767998,8.075317521599873
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,7,7,14,262.5156318445494,-0.30990653776243127,6.258222564031042
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,7,42,14,275.1584991808076,-0.4391161116107154,6.7245252330448
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,7,2026,14,343.2258919921448,-1.2391854121416723,7.590712681201074
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,7,27182,14,242.24320264796668,-0.11540649884651244,5.702534508791314
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,7,31415,14,313.31865624517206,-0.8659606543010094,7.5250594510350854
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,8,7,14,984.6931603489153,-3.5357867588466085,65.30107987377777
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,8,42,14,946.4168786906063,-3.1900165681379233,63.644564139649205
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,8,2026,14,1018.3359051310475,-3.8510181499140357,68.9654427842898
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,8,27182,14,1112.0419459697493,-4.784863613386128,74.93558257602027
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,8,31415,14,1414.93910996253,-8.365399075707064,95.92616454375931
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,9,7,14,507.90636114347404,-1.9666166568354821,10.74270175585532
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,9,42,14,350.7708656634959,-0.41495020301259755,7.659061918166706
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,9,2026,14,477.4451542417882,-1.621447150005018,10.828736914814405
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,9,27182,14,441.54337323159905,-1.2420271584945128,10.238255767400407
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,9,31415,14,385.4225663655118,-0.7083167707818689,8.584974949060818
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,10,7,14,845.7063120776238,-3.4189149082538215,73.9286749826518
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,10,42,14,776.8334657349867,-2.7284845500971793,66.18200101250373
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,10,2026,14,912.3696213302898,-4.1430189845596175,78.7658621991661
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,10,27182,14,1106.2473975973066,-6.561031002059692,96.62740871664266
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,10,31415,14,859.9652702032064,-3.5691805540483728,76.61121994376467
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,11,7,14,927.5159765793499,-1.9855460514534053,58.34541518896385
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,11,42,14,845.4608926922883,-1.4806644557923763,54.102938090454124
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,11,2026,14,509.69995198457707,0.09840776729085254,32.08878620764252
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,11,27182,14,851.4586248503163,-1.515985154696256,53.538370988879194
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,11,31415,14,621.53684950042,-0.34064792505571795,38.35180537638952
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,12,7,14,715.5975295918784,-3.6724595401305518,15.655864312130872
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,12,42,14,445.37108139033387,-0.8098888837826748,9.982082311836697
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,12,2026,14,425.22970475164556,-0.649890317918199,9.527860748042047
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,12,27182,14,289.68338437682587,0.23430633208459983,5.713281115470009
+temporal_expansivo_sem_municipio,Temporal expansivo sem município,Este TCC — controle espacial,teste externo,clima_ano,12,31415,14,324.1622351089239,0.04118963435997025,7.407760072405786
+pereira_aplicacao_80_20,Aleatório 80/20 (semente 49),"Pereira, Beker e Schmoeller (2024)",teste,clima_ano_municipio,1,7,68,268.86990455555207,0.9080859167395695,9.343173971134327
+pereira_aplicacao_80_20,Aleatório 80/20 (semente 49),"Pereira, Beker e Schmoeller (2024)",teste,clima_ano_municipio,1,42,68,252.43752597749378,0.9189775252114274,8.83883719913862
+pereira_aplicacao_80_20,Aleatório 80/20 (semente 49),"Pereira, Beker e Schmoeller (2024)",teste,clima_ano_municipio,1,2026,68,270.6056480209511,0.9068953466123593,9.176533778570061
+pereira_aplicacao_80_20,Aleatório 80/20 (semente 49),"Pereira, Beker e Schmoeller (2024)",teste,clima_ano_municipio,1,27182,68,247.48440476517337,0.9221258448542453,8.37250298682061
+pereira_aplicacao_80_20,Aleatório 80/20 (semente 49),"Pereira, Beker e Schmoeller (2024)",teste,clima_ano_municipio,1,31415,68,244.9010189620987,0.923743150603489,8.427134254352204
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,1,7,112,291.2420491074,0.9053638846164637,10.524253000468699
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,1,42,112,295.7687648674639,0.9023992028909272,10.274032659744009
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,1,2026,112,313.1068937832427,0.8906209848640693,11.884376544274533
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,1,27182,112,283.9769539817027,0.9100264322248252,11.063809414373992
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,1,31415,112,285.32807681499247,0.9091682320392421,10.250737087607048
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,2,7,112,312.26797007898176,0.8850994127463412,11.5014719655392
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,2,42,112,302.0924512833428,0.892465674695162,10.691428800554538
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,2,2026,112,325.0021684361556,0.8755371087294386,12.00262929384579
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,2,27182,112,301.20958163078285,0.8930932975437674,10.639723357114216
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,2,31415,112,298.9079963133974,0.8947208342583662,10.661628665081476
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,3,7,112,280.76731567825146,0.9170186484363791,11.253806263716209
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,3,42,112,293.95014036983196,0.9090432889204593,11.762810106985057
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,3,2026,112,312.02544598438783,0.8975133188220138,12.534041496652355
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,3,27182,112,293.5460002375669,0.9092932223805592,11.755391865168729
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,3,31415,112,301.02495809645546,0.9046122919890688,12.151372239132781
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,4,7,112,321.3835357261501,0.9000374169505038,12.855488131056264
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,4,42,112,321.0199087600956,0.900263492796359,12.983867003595796
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,4,2026,112,323.04773247080277,0.8989994787556654,12.59636328669338
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,4,27182,112,324.97078799983404,0.8977934172275791,12.6534907112258
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,4,31415,112,334.9672851465782,0.8914087061114466,13.516950441766443
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,5,7,112,332.17650578053167,0.8841601984895527,13.99546935942391
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,5,42,112,300.50425865390287,0.905197183041714,11.252229499338913
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,5,2026,112,310.2843624143131,0.8989259292019962,12.069600790191092
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,5,27182,112,307.1109185797703,0.9009828335771426,11.938747796165117
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,5,31415,112,312.7918805878973,0.897285697272483,12.306697171880353
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,6,7,112,318.2235124046732,0.9007633062118361,11.878284408389534
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,6,42,112,327.25417325621055,0.8950510389004256,11.889041210813621
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,6,2026,112,363.8089053318692,0.8702956899540626,13.229950401316648
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,6,27182,112,361.5697952713419,0.8718873415066288,12.807079504846767
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,6,31415,112,399.26813143432526,0.843779849683172,13.605953895004205
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,7,7,112,341.81525113027976,0.8692505908651914,13.4860973729632
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,7,42,112,351.4644396060496,0.8617644821460113,13.59853795534543
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,7,2026,112,342.85866516955036,0.8684511297932652,13.04997829199311
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,7,27182,112,325.1677430360474,0.8816762907013398,13.013874221023245
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,7,31415,112,326.98419643398574,0.8803506375363382,13.21614501713855
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,8,7,112,368.48943041884166,0.8608008410169353,13.523394773204718
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,8,42,112,311.0578582903991,0.9008097703626384,13.004742560642711
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,8,2026,112,331.3612807614624,0.8874384509501942,12.917888109434262
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,8,27182,112,327.60820329383057,0.8899738094258034,12.76074382569999
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,8,31415,112,372.72342938456785,0.8575836249125043,13.746199289731573
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,9,7,112,308.1580820121011,0.8986680947709497,11.873869167063036
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,9,42,112,299.9502847570426,0.903994162470502,11.523434769438596
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,9,2026,112,316.4910423221191,0.8931137282789107,12.740892574462958
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,9,27182,112,301.97622931191165,0.9026928843941211,11.450934539639194
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,9,31415,112,299.91750219499073,0.9040151469168967,10.765456239922802
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,10,7,112,322.994182722174,0.8520216008763906,10.645584058665623
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,10,42,112,325.0101338902493,0.8501686375216668,10.888157205144795
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,10,2026,112,337.3188089432126,0.8386050134735914,11.438049563267084
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,10,27182,112,318.9130446184165,0.8557374877204627,10.619924721342196
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,10,31415,112,302.3596175100118,0.8703249279008962,10.102633496261282
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,11,7,112,317.62605035432523,0.8989665309606717,13.372324674317566
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,11,42,112,305.44631879611495,0.906566454893384,12.81860427238706
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,11,2026,112,321.19448108340646,0.8966836189506323,13.602655571470295
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,11,27182,112,310.3347432749331,0.9035518647485409,12.396421046120341
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,11,31415,112,315.1004869914076,0.9005668528849169,12.993985344394464
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,12,7,112,297.88068752615584,0.9013507883809156,10.500067797573724
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,12,42,112,304.98974554479213,0.8965859851849635,10.921601229400139
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,12,2026,112,324.7253184926539,0.8827693355328108,11.572029553297947
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,12,27182,112,291.63454603520313,0.9054444861258553,10.887070366756303
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,12,31415,112,292.4822448520055,0.904893995166181,10.715120977909667
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,13,7,112,307.6280884294572,0.8907436229601758,10.266695155314325
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,13,42,112,288.7926895682902,0.9037130982998036,10.273372190389276
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,13,2026,112,281.5463337188081,0.9084845174175036,10.164580991585435
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,13,27182,112,290.406335566266,0.9026340747857717,10.110338729478894
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,13,31415,112,282.74866934866975,0.9077012199126256,10.322602416584115
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,14,7,112,286.23288594471865,0.8880635063858757,9.765258401460946
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,14,42,112,263.8862508661265,0.9048593386868233,9.059918768695827
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,14,2026,112,286.3102771444141,0.8880029677749295,9.74280338936443
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,14,27182,112,266.15408109863495,0.9032170401809756,8.757880886823276
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,14,31415,112,263.1960797899939,0.9053563518057485,9.151891332949903
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,15,7,112,281.04948496864586,0.9091077175605686,10.66367082256802
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,15,42,112,262.4546316435764,0.9207371097440784,10.013202120748483
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,15,2026,112,280.13329650566953,0.9096993480917618,10.581999514605636
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,15,27182,112,271.9608029432329,0.9148912815117972,9.867820968990666
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,15,31415,112,283.7718909327478,0.9073383199611446,10.29219778478575
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,16,7,112,373.21694613207603,0.8283671029661148,12.69715213178027
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,16,42,112,382.0789085352003,0.820119555424816,12.739572894908974
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,16,2026,112,368.02232883651266,0.8331115958877746,12.08960367464164
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,16,27182,112,372.0134364816332,0.829472244631817,12.354915807071446
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,16,31415,112,387.0687742365533,0.8153904780878432,12.770675984435087
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,17,7,112,294.2994146262402,0.9010896941962068,11.0064445681903
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,17,42,112,276.1743261274743,0.9128977539497011,10.512008524034181
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,17,2026,112,287.08588680667395,0.9058790213784079,10.902804440223955
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,17,27182,112,262.7512656510083,0.9211589532996765,9.558826759679809
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,17,31415,112,287.8058903170847,0.905406323711536,11.797331604747253
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,18,7,112,277.8474183741557,0.905051650345727,9.420201250038927
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,18,42,112,272.0105453595927,0.9089989986861087,9.026219700234003
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,18,2026,112,293.3494821544823,0.8941610944034826,9.880393788875185
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,18,27182,112,274.6869623003949,0.9071994004748437,9.134928367154494
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,18,31415,112,286.44290451321706,0.8990861381824169,9.558055118346545
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,19,7,112,258.588965171521,0.9145537842172862,8.646945006288096
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,19,42,112,260.4824013255752,0.913297897129765,9.153196190329961
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,19,2026,112,268.60626464954584,0.9078054748056463,9.013740384201562
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,19,27182,112,260.94554387878446,0.9129893071318155,8.81119493981178
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,19,31415,112,266.307242952936,0.9093769209143315,9.795566836331574
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,20,7,112,291.1987463491738,0.9148678013952996,11.700017051029786
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,20,42,112,288.5460715189103,0.9164117603105947,11.179391588183949
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,20,2026,112,291.47271267785743,0.914707537467203,12.037216516462026
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,20,27182,112,286.4932110468907,0.9175969061430033,11.599298291466113
+pereira_tese_2_3_1_3,Aleatório 2/3–1/3 (20 repetições),Pereira (2024) — primeira análise,teste,clima_ano_municipio,20,31415,112,289.012419979155,0.9161413511698001,11.673395976059922
+pereira_tese_validacao_70_30,Aleatório 70/30 em 2001–2023,Pereira (2024) — segunda análise,validação,clima_ano_municipio,1,7,97,280.6705998039395,0.9082767323198564,11.80747029572606
+pereira_tese_validacao_70_30,Aleatório 70/30 em 2001–2023,Pereira (2024) — segunda análise,validação,clima_ano_municipio,1,42,97,288.5863472664701,0.9030300358231186,11.506043129823345
+pereira_tese_validacao_70_30,Aleatório 70/30 em 2001–2023,Pereira (2024) — segunda análise,validação,clima_ano_municipio,1,2026,97,280.8483108444982,0.9081605434655116,11.122748948590303
+pereira_tese_validacao_70_30,Aleatório 70/30 em 2001–2023,Pereira (2024) — segunda análise,validação,clima_ano_municipio,1,27182,97,268.4841367468393,0.9160688962909387,10.543329449545137
+pereira_tese_validacao_70_30,Aleatório 70/30 em 2001–2023,Pereira (2024) — segunda análise,validação,clima_ano_municipio,1,31415,97,275.43698184249536,0.9116655367490569,10.420042359308715
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,1,7,33,230.93431918231337,0.9276766895292341,8.615100604256703
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,1,42,33,235.97995047406084,0.9244818135898658,8.607010865350134
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,1,2026,33,233.33316264113932,0.926166360692355,7.890033002049567
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,1,27182,33,252.55026921353735,0.9135038032255952,9.654838396424005
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,1,31415,33,246.6683338969679,0.9174859049074607,9.417038842499686
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,2,7,33,251.63256656546093,0.9331322390003943,9.730869616234232
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,2,42,33,262.1744083995175,0.9274121922485893,10.457610549451507
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,2,2026,33,271.38752135849893,0.9222209138786285,10.665656578042682
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,2,27182,33,262.0194093290663,0.9274979955652022,10.645102074587333
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,2,31415,33,270.58418731857034,0.9226807000163889,10.568408320928505
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,3,7,32,292.93284744828634,0.9007645821433212,11.847124818245224
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,3,42,32,294.0139590213413,0.9000307447855388,11.333145425415228
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,3,2026,32,291.5364294027239,0.9017084423920408,10.68151764857419
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,3,27182,32,286.436807863612,0.905117043903934,10.622041974320162
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,3,31415,32,303.0183646314359,0.8938137078003866,11.599234911928411
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,4,7,32,253.42767410943955,0.8997728704711259,9.640767767486205
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,4,42,32,246.7874900512598,0.9049562640690233,8.266359628119602
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,4,2026,32,253.22526863127055,0.8999329036562597,8.21644563961921
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,4,27182,32,248.04484582580415,0.903985321662869,7.922772384294732
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,4,31415,32,267.9238862090741,0.8879788350077951,8.526713468810925
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,5,7,32,329.00028589291895,0.8916055640617268,15.082637337552157
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,5,42,32,340.7173606632579,0.883747322356773,15.479335243313471
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,5,2026,32,363.73969125305535,0.8675061174406243,16.247316268213854
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,5,27182,32,320.44661018652766,0.8971685871894589,14.573497809508611
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,5,31415,32,405.2126253144492,0.8355702578696149,18.19462792114807
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,6,7,32,308.6341393267179,0.869674307350198,11.970014281188249
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,6,42,32,300.6532181078016,0.8763273040077154,11.297545952444562
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,6,2026,32,279.2691014715641,0.8932942334221166,10.591463459274241
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,6,27182,32,313.33964043952506,0.8656700676060491,12.408438128973035
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,6,31415,32,311.2779203313789,0.8674319869001592,11.570037746731117
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,7,7,32,249.78029857703046,0.9366637457827883,10.522415615084867
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,7,42,32,243.2214553163709,0.9399462986632562,9.253166855461489
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,7,2026,32,253.35936643056675,0.9348356687071657,8.90415515373471
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,7,27182,32,248.56260203051158,0.9372797779132511,9.52735541731244
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,7,31415,32,245.04999816876145,0.9390399349893922,9.309552383512303
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,8,7,32,340.3875209312521,0.8856967569214678,14.028551422475024
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,8,42,32,317.33377146829525,0.9006554883036622,13.601355770016283
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,8,2026,32,324.0731493285199,0.8963910214669005,13.665105509246553
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,8,27182,32,338.78777941299586,0.8867686290853166,14.858120636451531
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,8,31415,32,324.53783107472566,0.8960936829285598,13.899142498621972
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,9,7,32,290.5908791290968,0.9004318552481824,10.38643250150795
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,9,42,32,284.8341092667136,0.9043377815357693,10.296221431546353
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,9,2026,32,298.34326929555635,0.8950484283975761,11.71195047510584
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,9,27182,32,286.50719536739956,0.9032106609786593,10.748930258008286
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,9,31415,32,284.93349193863133,0.904271014072491,11.169177079247671
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,10,7,32,233.455540747962,0.9237090906096063,9.11290894737568
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,10,42,32,208.45788345627915,0.9391723458478541,7.973245137884582
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,10,2026,32,226.36506931473807,0.9282729049127854,8.838886563619086
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,10,27182,32,207.75082693116576,0.9395842818212993,7.599911974908384
+pereira_tese_cv10,Validação cruzada aleatória 10-fold em 2001–2023,Pereira (2024) — segunda análise,validação cruzada,clima_ano_municipio,10,31415,32,217.44061851158327,0.9338171035766079,8.332182820019568
+pereira_tese_ultima_safra,Última safra reservada (2024),Pereira (2024) — adaptação de 1/7,predição final,clima_ano_municipio,1,7,14,353.6097587029176,-0.14092308608492332,7.208416340040204
+pereira_tese_ultima_safra,Última safra reservada (2024),Pereira (2024) — adaptação de 1/7,predição final,clima_ano_municipio,1,42,14,369.62341704023413,-0.24659918728868324,7.537971721847852
+pereira_tese_ultima_safra,Última safra reservada (2024),Pereira (2024) — adaptação de 1/7,predição final,clima_ano_municipio,1,2026,14,339.29036330020165,-0.050390859136496546,8.032544463949703
+pereira_tese_ultima_safra,Última safra reservada (2024),Pereira (2024) — adaptação de 1/7,predição final,clima_ano_municipio,1,27182,14,313.9021297588399,0.10092399157985199,6.16707977366228
+pereira_tese_ultima_safra,Última safra reservada (2024),Pereira (2024) — adaptação de 1/7,predição final,clima_ano_municipio,1,31415,14,328.30711809321235,0.01651332103648584,7.087776840915898
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,1,7,24,307.6582639747615,0.8859759943262151,15.106957193062756
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,1,42,24,298.70139074516675,0.8925185262134432,14.339746649424015
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,1,2026,24,298.35077482203485,0.8927707017984502,13.848492255685764
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,1,27182,24,307.6311696009778,0.8859960768226413,14.457488745484483
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,1,31415,24,341.59189530796914,0.8594359572301289,17.142818285779512
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,2,7,24,336.51827660447935,0.8500518382315608,13.616714694090176
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,2,42,24,356.53578680004927,0.8316821829586293,15.248554080161364
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,2,2026,24,274.6822992495364,0.9000954697970512,11.81868368619221
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,2,27182,24,399.19479966704614,0.7889945931128488,15.698160328196707
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,2,31415,24,378.1215185670499,0.8106843047983268,15.50830224182531
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,3,7,24,338.8481146179428,0.8770792114641651,10.05041344990827
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,3,42,24,334.4709609025484,0.8802344188311095,10.13935868333571
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,3,2026,24,330.8100794829995,0.8828418088524761,10.073735215477226
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,3,27182,24,347.58058033718686,0.8706619828683391,10.525857136971661
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,3,31415,24,334.5412330481054,0.8801840881928531,9.953766595789084
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,4,7,24,305.3956055978172,0.8656177736201035,11.193157777547748
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,4,42,24,262.8535508165373,0.9004493818473422,9.47806403056562
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,4,2026,24,288.90301055222994,0.8797402214582734,10.805493243285449
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,4,27182,24,283.68231881392387,0.8840473172599604,9.945658019402158
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,4,31415,24,284.40023350566935,0.8834596918642145,10.73142458026601
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,5,7,24,360.1962427803034,0.8374199283805932,15.011785531374885
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,5,42,24,250.4152765540822,0.9214202590684812,9.560669757793626
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,5,2026,24,283.91478771875063,0.8989898582562148,11.23053978205754
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,5,27182,24,255.07582415305524,0.918468102302217,10.119187162439504
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,5,31415,24,267.889684683326,0.9100707573606057,10.599935622728465
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,6,7,24,186.04042835990325,0.9578477191960041,6.468893389039475
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,6,42,24,211.52227279630966,0.945509771926381,6.471116079461525
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,6,2026,24,198.76572675713035,0.9518840107683498,6.4776698336185285
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,6,27182,24,187.98257329318554,0.9569630388797994,6.260420494428203
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,6,31415,24,197.52044075230882,0.9524850245597009,6.733413220616455
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,7,7,24,290.75061617954213,0.9000669524975793,9.550858138380258
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,7,42,24,281.1669654958854,0.9065463148381965,9.31989328821521
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,7,2026,24,286.3562756646628,0.9030648571206702,9.506350357570302
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,7,27182,24,285.17302646585944,0.903864291027995,9.328342734816987
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,7,31415,24,278.09011072221745,0.908580480552886,9.008802121916977
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,8,7,24,262.66435308632543,0.9096133605341128,7.972981870197022
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,8,42,24,266.22431396814306,0.9071466882626524,8.130167300871832
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,8,2026,24,250.41375573858662,0.9178479644771959,8.35230201094195
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,8,27182,24,252.74568203867443,0.9163107926770565,8.063918139810028
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,8,31415,24,246.6491358507045,0.9202994788232314,8.01778617912005
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,9,7,24,282.59403096190334,0.9098216447510015,11.959770133797859
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,9,42,24,279.74238284968084,0.9116324363949062,11.02323890435595
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,9,2026,24,267.0383597598984,0.9194763143238928,11.273214030687454
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,9,27182,24,276.2847491735674,0.9138033938115662,11.48050020660618
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,9,31415,24,278.8614727731105,0.9121880998668663,11.746166890710393
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,10,7,24,303.89621794961784,0.9055525646722122,11.003364346372154
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,10,42,24,302.2735224134923,0.9065585018823451,11.12287886354819
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,10,2026,24,297.36785524107995,0.9095668580487104,10.240085240434286
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,10,27182,24,293.21996581090605,0.9120721090054447,9.867338703923524
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,10,31415,24,300.03558692979874,0.907937001254796,10.925261893019192
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,11,7,24,276.15952320353915,0.9197438531311788,13.13179361025656
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,11,42,24,253.27516379246293,0.9324938303376878,11.317177316329811
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,11,2026,24,265.9362494856952,0.9255759437871603,12.847016729181192
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,11,27182,24,243.52571296212915,0.9375909022834928,11.07788131420829
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,11,31415,24,259.2171437789496,0.9292892084648952,11.538368125800863
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,12,7,24,246.04301916471692,0.9170794697946583,8.092186583522347
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,12,42,24,240.252263708592,0.9209366973193313,7.881428780043741
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,12,2026,24,215.77025905518894,0.9362290126336311,7.172049824529627
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,12,27182,24,259.7944418366786,0.9075515389747533,8.662715128840055
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,12,31415,24,231.25651948826533,0.9267465732856518,7.641878565002956
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,13,7,24,333.1175213641514,0.8862731521752287,13.633462062894376
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,13,42,24,326.90376811291924,0.8904763516079767,13.155643394694694
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,13,2026,24,347.874581358734,0.8759737986006546,14.582134105183371
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,13,27182,24,347.7394020931754,0.8760701696161858,14.786880131642443
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,13,31415,24,347.344670078364,0.8763513647089102,14.696613917023177
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,14,7,24,244.62223466438215,0.9220592632401263,8.252370277028907
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,14,42,24,236.58230315040623,0.9270983833703151,8.076371502845342
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,14,2026,24,232.05380650427188,0.9298625387232373,7.801075065076408
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,14,27182,24,238.7424104536323,0.925761054042604,8.100948626683474
+guimaraes_municipio_fora,Município inteiro fora (14 folds),Guimarães (2019) — generalização espacial,teste,clima_ano,14,31415,24,241.2039803865217,0.9242222704141834,7.986485689819819
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,1,7,1,31.5546875,,0.8765190972222222
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,1,42,1,55.33984375,,1.5372178819444444
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,1,2026,1,31.8095703125,,0.8835991753472222
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,1,27182,1,77.148193359375,,2.14300537109375
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,1,31415,1,103.490234375,,2.874728732638889
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,2,7,1,69.204345703125,,1.9223429361979163
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,2,42,1,5.46923828125,,0.1519232855902778
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,2,2026,1,43.893798828125,,1.2192721896701388
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,2,27182,1,98.458984375,,2.734971788194444
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,2,31415,1,68.2490234375,,1.895806206597222
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,3,7,1,29.92333984375,,0.7126301463145988
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,3,42,1,39.2998046875,,0.935932476482496
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,3,2026,1,28.447265625,,0.6774771522981662
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,3,27182,1,54.1484375,,1.289555548940224
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,3,31415,1,67.3955078125,,1.605037099607049
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,4,7,1,67.697021484375,,1.8441030096533644
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,4,42,1,55.423095703125,,1.5097547181456006
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,4,2026,1,69.877685546875,,1.9035054630039496
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,4,27182,1,18.90283203125,,0.5149232370266957
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,4,31415,1,12.329345703125,,0.3358579597691364
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,5,7,1,280.841064453125,,7.69427573844178
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,5,42,1,294.2255859375,,8.060974957191782
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,5,2026,1,277.158203125,,7.593375428082191
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,5,27182,1,303.681884765625,,8.320051637414384
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,5,31415,1,238.71142578125,,6.5400390625
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,6,7,1,234.02587890625,,6.371518619827117
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,6,42,1,287.9921875,,7.840789205009529
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,6,2026,1,225.10546875,,6.128654199564389
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,6,27182,1,301.494140625,,8.208389344541247
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,6,31415,1,289.403076171875,,7.879201638221481
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,7,7,1,363.7802734375,,8.651136110285375
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,7,42,1,382.4599609375,,9.095361734542212
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,7,2026,1,367.5400390625,,8.74054789684899
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,7,27182,1,394.413330078125,,9.379627350252676
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,7,31415,1,396.974609375,,9.440537678359098
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,8,7,1,55.65234375,,1.4240620202149437
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,8,42,1,35.71826171875,,0.913978037839048
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,8,2026,1,51.24951171875,,1.311399992803224
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,8,27182,1,47.578857421875,,1.2174733219517655
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,8,31415,1,20.593505859375,,0.5269576729625128
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,9,7,1,608.75537109375,,20.251343017090814
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,9,42,1,622.124755859375,,20.696099662653857
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,9,2026,1,607.73583984375,,20.21742647517465
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,9,27182,1,637.15234375,,21.196019419494345
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,9,31415,1,682.7236328125,,22.712030366350632
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,10,7,1,659.123779296875,,19.859107541333987
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,10,42,1,718.12939453125,,21.636920594493823
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,10,2026,1,668.09375,,20.129368785778848
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,10,27182,1,720.12548828125,,21.697062015102443
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,10,31415,1,721.70556640625,,21.744669069185
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,11,7,1,404.9970703125,,11.098850926623731
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,11,42,1,423.847412109375,,11.615440178387914
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,11,2026,1,362.588134765625,,9.936643868611265
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,11,27182,1,398.338623046875,,10.916377721207866
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,11,31415,1,393.5322265625,,10.78465953857221
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,12,7,1,105.25048828125,,2.6207790906685755
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,12,42,1,55.25830078125,,1.3759537047124004
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,12,2026,1,109.05810546875,,2.715590275616285
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,12,27182,1,33.697265625,,0.8390753392679282
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,12,31415,1,45.841064453125,,1.1414607682551046
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,13,7,1,388.769287109375,,9.289588700343488
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,13,42,1,410.2265625,,9.80230734767025
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,13,2026,1,392.352783203125,,9.375215847147553
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,13,27182,1,421.764404296875,,10.078002492159497
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,13,31415,1,421.189453125,,10.064264112903226
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,14,7,1,5.86083984375,,0.1500086983299206
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,14,42,1,27.83447265625,,0.7124257142628616
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,14,2026,1,11.71484375,,0.2998424302533913
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,14,27182,1,33.2587890625,,0.8512615577809061
+guimaraes_celula_2024,Uma célula município–2024 por execução,Guimarães (2019) — adaptação de 2018,teste,clima_ano_municipio,14,31415,1,41.49755859375,,1.062133570354492

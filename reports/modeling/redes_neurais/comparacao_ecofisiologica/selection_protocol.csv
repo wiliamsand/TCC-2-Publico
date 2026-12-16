@@ -1,0 +1,2 @@
+criterio_primario,desempate_1,desempate_2,cenario,configuracao,modelo,rmse_medio_selecao_kg_ha,rmse_desvio_padrao_selecao_kg_ha,r2_medio_selecao
+menor_rmse_medio_cinco_sementes,menor_desvio_padrao_rmse,maior_r2_medio,ate_fevereiro,clima_ano_municipio,lstm,650.5648029215308,52.40777033603344,0.5623068475172284

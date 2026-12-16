@@ -1,0 +1,481 @@
+grupo,nome_grupo,cenario,configuracao,modelo,semente,ano,n_previsoes,rmse_kg_ha,r2
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2013,14,642.9681708187957,-3.090096911537442
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2013,14,567.5816572996091,-2.187214945614807
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2013,14,598.0046278638681,-2.5380481543821776
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2013,14,305.0333557839585,0.07944590372110638
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2013,14,413.6357421433747,-0.6927419907838059
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2014,14,402.4281708957251,-4.1936605801882445
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2014,14,834.8184592040041,-21.350173631397173
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2014,14,316.27952514326284,-2.2080340602775874
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2014,14,547.8149984258896,-8.624200264064068
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2014,14,688.076605569556,-14.18344773473136
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2015,14,263.0845331961777,0.2677543622736984
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2015,14,272.7805177919816,0.21278590983131085
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2015,14,227.0976925554008,0.454378339300607
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2015,14,286.4270391427006,0.13205103976203114
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2015,14,361.71199576016693,-0.38417813198482875
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2016,14,352.8073802613033,0.013247984930859658
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2016,14,376.5703587008791,-0.12415180772270196
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2016,14,461.72272533870927,-0.6900330589603885
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2016,14,389.4271989414367,-0.20222363270240007
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2016,14,391.96538706892574,-0.21794628440216401
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2017,14,825.6203755223453,-8.725746700868617
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2017,14,884.7750239044083,-10.169348938995192
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2017,14,772.978929011959,-7.525060321514783
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2017,14,818.2400786829123,-8.552645162543586
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2017,14,798.8659118013184,-8.105628540966086
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2018,14,656.2247156802725,-5.429414179570057
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2018,14,657.6552060989784,-5.457475420086267
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2018,14,441.6528593489071,-1.912247827159904
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2018,14,622.2960129777417,-4.78176284490538
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2018,14,651.0569107072309,-5.328548943398166
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2019,14,491.30303023449176,-3.5880575512423736
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2019,14,363.4510713586185,-1.5108564159201476
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2019,14,281.92867274983826,-0.5108051792949644
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2019,14,383.41395340278956,-1.7942534718067038
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2019,14,422.6904234685857,-2.396055572945681
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2020,14,1193.362262436901,-5.661858230800911
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2020,14,1534.789270708954,-10.019155079295064
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2020,14,1416.5716650809225,-8.387023116784588
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2020,14,1158.5719011182944,-5.279090880323161
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2020,14,1724.7001227168003,-12.914832238908096
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2021,14,666.667828732,-4.111085224467689
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2021,14,622.5199324525987,-3.4565691542452743
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2021,14,512.8394755501517,-2.0245239055837376
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2021,14,511.72501509499665,-2.011392896868589
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2021,14,913.6123484455306,-8.598824437426154
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2022,14,961.4116281517386,-4.710777447960993
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2022,14,1471.3080326106829,-12.374689446251937
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2022,14,1682.2583397739877,-16.48484854064205
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2022,14,1321.0010391938122,-9.7815900163763
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2022,14,1107.5802701541163,-6.5792619365980824
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2023,14,531.5331149676515,0.019513475002128744
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2023,14,836.2624789801215,-1.4269800099160932
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2023,14,649.4553264885977,-0.46379258286058267
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2023,14,692.1671089339986,-0.6626578711668827
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2023,14,875.563129945228,-1.6604549320996078
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,2024,14,460.8501235791924,-0.9378818748719575
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,2024,14,307.0084186935349,0.13998019275983387
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,2024,14,289.016360884398,0.23782843713680502
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,2024,14,304.21873968600056,0.15553858661681785
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,2024,14,287.5193816784751,0.24570342491863184
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2013,14,538.9705036165041,-1.8739859842243956
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2013,14,374.0078759207155,-0.3839364413060591
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2013,14,519.0304159820246,-1.6652642101364146
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2013,14,451.0078742150429,-1.0124398028475974
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2013,14,357.0311776793902,-0.26115055276671617
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2014,14,353.1389112525591,-2.9993366395102727
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2014,14,200.54401106159025,-0.2897816932325863
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2014,14,219.31759458204667,-0.5425660273824053
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2014,14,656.6443208674721,-12.827930863474053
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2014,14,523.6752486391186,-7.7946975696622545
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2015,14,314.8670697009903,-0.04886753906485786
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2015,14,271.0886420919653,0.22252075493502044
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2015,14,248.5185962312477,0.3465927580422208
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2015,14,270.0552080460127,0.22843721111506787
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2015,14,245.16222253117573,0.36412279061417796
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2016,14,503.9444028353857,-1.0132511279294807
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2016,14,332.0968058474857,0.125696743207235
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2016,14,280.20514663444067,0.3775780284790696
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2016,14,320.3332984346487,0.1865387487829664
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2016,14,330.82936394340805,0.1323575360119441
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2017,14,747.1967102015698,-6.965848674233849
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2017,14,743.4918894646489,-6.887050477536094
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2017,14,691.2816772939389,-5.8182393299627195
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2017,14,762.3812537386493,-7.292902654178105
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2017,14,731.5767189680099,-6.636281025134318
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2018,14,810.1278975405645,-8.798811709285218
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2018,14,418.8904908394684,-1.6197945852874582
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2018,14,450.1065525128343,-2.024801693798368
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2018,14,631.4716892146621,-4.9535225935991765
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2018,14,533.424301856778,-3.248267273125591
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2019,14,243.94797990760605,-0.13116100134172615
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2019,14,357.70001023075207,-1.4320241128937892
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2019,14,246.2237555982612,-0.15236450798462853
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2019,14,286.19932814479404,-0.556923203718237
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2019,14,418.19525029229993,-2.3242077931389824
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2020,14,799.5119918775035,-1.990203533941338
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2020,14,1228.7234880068788,-6.062510502443734
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2020,14,1303.3919676682356,-6.946957066245668
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2020,14,1060.4298068124053,-4.260349976361919
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2020,14,1186.7765524432245,-5.588532622364908
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2021,14,668.3257615630617,-4.136538298397918
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2021,14,721.7542327368761,-4.990634257410568
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2021,14,463.70570840580467,-1.4727431716161608
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2021,14,592.043591653067,-3.0308950975345885
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2021,14,787.3997356572673,-6.12991998460975
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2022,14,479.33116831941794,-0.4195406521289953
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2022,14,987.128321604788,-5.020377437278217
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2022,14,948.6135825602358,-4.559748830349809
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2022,14,1567.5846047527548,-14.182331643045408
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2022,14,736.4336026117194,-2.350762820671916
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2023,14,947.8807217424334,-2.1180879243558555
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2023,14,948.8546369789253,-2.1244986748838457
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2023,14,1309.2653963672083,-4.948895713503829
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2023,14,630.4742444635915,-0.379480850068441
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2023,14,720.9292458184967,-0.8037081344494719
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,2024,14,595.7092148640263,-2.2379975846251887
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,2024,14,644.8792229554526,-2.794588217617944
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,2024,14,543.499994443972,-1.6952991364279
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,2024,14,295.1925237696659,0.20490578730332387
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,2024,14,364.315187443207,-0.21105101182740005
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2013,14,720.5294578794543,-4.1363916559805025
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2013,14,585.607893784827,-2.392879956353436
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2013,14,768.4067602672205,-4.841669784817364
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2013,14,322.2973584014546,-0.027704224241068776
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2013,14,771.3007114043664,-4.885754096163983
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2014,14,269.51905721852137,-1.3295700386484586
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2014,14,327.72181904068725,-2.4443519973319936
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2014,14,238.54865156071384,-0.8249490597795317
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2014,14,215.46230669316643,-0.48881050481789834
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2014,14,345.3792760012481,-2.825510197811148
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2015,14,228.97325294718118,0.4453287344004956
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2015,14,262.0216795623214,0.2736589119169639
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2015,14,373.8458299774972,-0.47860183699124903
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2015,14,195.68124778976033,0.5948978220663579
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2015,14,241.20413082288064,0.3844892499991266
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2016,14,258.87664528717823,0.4687261458974824
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2016,14,368.8359366739942,-0.07844786982163754
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2016,14,291.68945212693126,0.32551212240358574
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2016,14,246.18902538779733,0.5195257946043155
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2016,14,261.58747830484555,0.45754139634028923
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2017,14,529.8225536350263,-3.005189166673949
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2017,14,629.2422898764232,-4.649343151950753
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2017,14,578.1963637498226,-3.769939404117893
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2017,14,600.3613839850457,-4.142658075303874
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2017,14,570.4259393526128,-3.6425937484252016
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2018,14,583.172382173966,-4.077619275461497
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2018,14,430.52777847964865,-1.7673786962469236
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2018,14,855.3710259071784,-9.923839420936996
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2018,14,646.6289395683021,-5.242758169077781
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2018,14,444.2095019090238,-1.946062290627078
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2019,14,366.26299392421555,-1.5498583411821962
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2019,14,430.1163034941973,-2.5164284157403336
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2019,14,332.89122799042326,-1.1063700637662865
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2019,14,446.4201514512131,-2.788066132296809
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2019,14,460.7990718212548,-3.036018633760235
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2020,14,1184.96363770018,-5.568418768989602
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2020,14,1300.5726165898418,-6.91261432015389
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2020,14,727.1387386612105,-1.4733487137060046
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2020,14,854.8204082895975,-2.4182242464679007
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2020,14,1362.1868376398525,-7.680088341760559
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2021,14,1100.5979573839834,-12.930013317846495
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2021,14,884.0274456269922,-7.98722518320457
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2021,14,719.000799279098,-4.945013881750761
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2021,14,586.5464389400643,-2.9563885067237465
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2021,14,1034.3187945546879,-11.302771539593705
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2022,14,1272.537973808545,-9.005020818482299
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2022,14,1293.3456406887299,-9.334886271846743
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2022,14,837.1107492134971,-3.3295457387595437
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2022,14,608.6138049133147,-1.2885483531437387
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2022,14,1387.7417573437217,-10.898543635258715
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2023,14,569.3994356267186,-0.1251619600196736
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2023,14,1107.1425999365174,-3.2539080617953786
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2023,14,549.6454201891343,-0.04844632925788561
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2023,14,690.9128993075228,-0.6566378445718004
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2023,14,638.8968724609374,-0.4165845490606055
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,2024,14,370.9777019663986,-0.2557508981941796
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,2024,14,445.33623376049695,-0.8096056688499391
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,2024,14,606.6602029207289,-2.3581407613356107
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,2024,14,341.09730562112804,-0.061608682775462054
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,2024,14,352.39317621910243,-0.13308597595078542
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2013,14,631.4718921507641,-2.945142529924875
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2013,14,575.7422633043223,-2.2795244353129265
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2013,14,647.6437408251993,-3.1497983620271333
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2013,14,462.3563458947661,-1.1149898873443997
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2013,14,526.1501761511231,-1.7388868441083116
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2014,14,301.96003878329316,-1.9241238256365252
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2014,14,645.6536226736206,-12.368909972661724
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2014,14,400.6739798391646,-4.148480760230392
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2014,14,492.8356071747908,-6.789345547318736
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2014,14,557.2628137110848,-8.959027723373119
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2015,14,304.77163055867516,0.0173129404264184
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2015,14,246.5328407892083,0.3569929713540454
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2015,14,287.6223250182513,0.1247918660735099
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2015,14,372.3313509067122,-0.46664623635194813
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2015,14,236.77082204054986,0.40690737468053517
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2016,14,589.1999402963747,-1.7520611998993907
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2016,14,481.6845420678021,-0.8393234929519184
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2016,14,638.7085683239551,-2.23398635886939
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2016,14,675.5303297934295,-2.6176154885047596
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2016,14,635.4697096404998,-2.201270758419094
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2017,14,885.6731277681388,-10.192035670294407
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2017,14,963.9461909887061,-12.257686124767307
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2017,14,942.7683371986471,-11.681543812736347
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2017,14,903.5404492038354,-10.648160574639808
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2017,14,954.1325254601215,-11.989114684449186
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2018,14,1061.4858834557933,-15.822660589158822
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2018,14,679.256518228251,-5.88864598137036
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2018,14,535.2693717376881,-3.277706899560596
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2018,14,841.8308323856685,-9.580736348568323
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2018,14,984.706967314107,-13.477056138962682
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2019,14,239.05003453869443,-0.08619448391558171
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2019,14,414.07660174491525,-2.259052468581064
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2019,14,456.4998072283351,-2.961057696462789
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2019,14,353.4661402357383,-1.3747921597681598
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2019,14,259.00982446822456,-0.2751534390758388
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2020,14,662.238894565717,-1.051540781147985
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2020,14,1472.2386207755392,-9.139281920984713
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2020,14,1482.213081813316,-9.277135205849403
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2020,14,612.6879444433027,-0.7560199930554039
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2020,14,1218.942246174458,-5.950515951997107
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2021,14,213.24433651208807,0.477063280516033
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2021,14,189.18097839125463,0.588424929658494
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2021,14,189.8932807804828,0.585319777954926
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2021,14,491.42826338708954,-1.7772462393507116
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2021,14,645.8001449638325,-3.7961240014518136
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2022,14,988.642699154324,-5.0388636211555085
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2022,14,1588.4846509366482,-14.589871665578343
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2022,14,1269.1392110910954,-8.951648295750173
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2022,14,1096.6800661400405,-6.43081405406935
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2022,14,1229.5179791534372,-8.339986795485949
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2023,14,867.2842462236587,-1.6103809515797027
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2023,14,1065.4037407768992,-2.9392125134971803
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2023,14,735.2152654187242,-0.875901401411064
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2023,14,656.3918221024646,-0.495227580877883
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2023,14,939.8466581434355,-2.0654552404627466
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,2024,14,335.52545104864987,-0.027209014305053403
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,2024,14,310.4209052124155,0.1207552046281054
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,2024,14,336.1208812346275,-0.030858060653399466
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,2024,14,447.8621690254635,-0.830191956564045
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,2024,14,436.3477090266178,-0.7372938586447728
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2013,14,903.8034220316177,-7.0816979040902766
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2013,14,833.0608745190765,-5.866068398657626
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2013,14,1083.2183312319055,-10.608781889071137
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2013,14,1081.6208747152814,-10.5745674566808
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2013,14,990.5915879404434,-8.708316381358788
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2014,14,550.2546974274782,-8.710114072105291
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2014,14,259.5211247648053,-1.1599427689201294
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2014,14,724.489881792117,-15.832997675845327
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2014,14,258.1365585531743,-1.1369573084777724
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2014,14,803.4737465385957,-19.70332959073588
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2015,14,245.54211404119968,0.3621506147301412
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2015,14,285.5232524760959,0.1375198187917639
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2015,14,272.5792226917428,0.21394731147966917
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2015,14,322.34876756700214,-0.09930496185029702
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2015,14,304.11416598174094,0.02154814469945865
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2016,14,335.3882365866122,0.10828032045068103
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2016,14,310.43367320165476,0.2360404811377006
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2016,14,458.539241957358,-0.6668085382564424
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2016,14,277.38831266520594,0.3900292402379698
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2016,14,282.8675379037838,0.3656938534570444
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2017,14,503.2754005067915,-2.613878572308697
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2017,14,362.07120962335614,-0.8704673665545697
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2017,14,630.6253866851418,-4.674205358075772
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2017,14,397.73098856524257,-1.257049111510049
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2017,14,594.5782677834424,-4.044059635886557
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2018,14,487.37243530580207,-2.546403627891208
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2018,14,466.1426540612014,-2.244172406521833
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2018,14,610.5832089563382,-4.566163395702518
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2018,14,837.7453443623846,-9.478286838809575
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2018,14,374.3968587708904,-1.0928139886475448
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2019,14,334.84196020731565,-1.131128920701412
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2019,14,288.0679141170304,-0.5773197717960978
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2019,14,358.22976002051314,-1.4392330491660288
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2019,14,307.85880550518795,-0.8014952914593865
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2019,14,291.9576424159263,-0.6202038784426314
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2020,14,816.5107087171446,-2.1187068642014837
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2020,14,901.3877784739046,-2.800792119223203
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2020,14,878.8880743190409,-2.61341571734547
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2020,14,1375.2910061434743,-7.847895648819604
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2020,14,1103.0622876302536,-4.6918161011413515
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2021,14,628.7919280185541,-3.5468229405490845
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2021,14,527.0497681257342,-2.1944594520480196
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2021,14,793.7477950578092,-6.245347009719894
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2021,14,901.5841313028774,-8.347740444178077
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2021,14,739.1977511879807,-5.283699394613968
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2022,14,1043.8520352221235,-5.732159228061176
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2022,14,517.5778523949905,-0.6551138128654184
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2022,14,647.3916273724664,-1.5894686145173886
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2022,14,831.3853510712104,-3.270524627342202
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2022,14,837.7628380890663,-3.3362935872039783
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2023,14,730.4204220581652,-0.8515131068605417
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2023,14,1292.8683148559235,-4.8008222820223105
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2023,14,651.4184758048917,-0.4726553528214017
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2023,14,1251.958468044276,-4.439523035117148
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2023,14,1177.2420770849694,-3.8096395350772774
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,2024,14,301.04005963637786,0.1730933836406312
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,2024,14,356.4741975154296,-0.15948219558315935
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,2024,14,601.4631278485176,-2.300850850569552
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,2024,14,378.9302748242099,-0.31016650970196347
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,2024,14,339.1162351132813,-0.049312987545446774
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2013,14,393.9795837301955,-0.5356847927972697
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2013,14,455.496143003279,-1.0526932650739709
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2013,14,577.0683954567102,-2.2946495765135704
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2013,14,447.50929675853024,-0.9813389338377456
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2013,14,441.25784252812815,-0.9263691923654547
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2014,14,383.0307415941383,-3.7050482029691256
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2014,14,367.73705933139416,-3.336822147353633
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2014,14,325.64183942037187,-2.400769624802868
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2014,14,441.33339008515793,-5.246408561599768
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2014,14,676.6951488500612,-13.685303978334606
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2015,14,210.70733739013664,0.5302946809016684
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2015,14,210.863448917138,0.5295984205908874
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2015,14,262.15748168260586,0.27290581223845334
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2015,14,186.9440858977006,0.6302658027108161
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2015,14,191.87411870864975,0.610507628467638
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2016,14,467.6260384919999,-0.7335248453762424
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2016,14,562.9930922757807,-1.5126895385944823
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2016,14,558.191678502085,-1.4700139987988767
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2016,14,503.0232853375474,-1.00589814993032
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2016,14,452.3425543521992,-0.6220625273077076
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2017,14,568.5034978959133,-3.6113536717524326
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2017,14,539.0339666952514,-3.145667005790947
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2017,14,563.6143754305809,-3.532379566815206
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2017,14,572.6051409429116,-3.678133762579349
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2017,14,634.9425039854115,-4.752159904036539
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2018,14,477.04084035194074,-2.3976399905728156
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2018,14,477.04698970456053,-2.3977275865154426
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2018,14,527.4847507084859,-3.1541871193234483
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2018,14,530.2388822359959,-3.197680495558119
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2018,14,493.2123397097031,-2.6319018572750275
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2019,14,216.31716552572033,0.11056966267294
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2019,14,322.1013702788631,-0.9720372594092976
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2019,14,274.5593243360284,-0.4328554048640809
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2019,14,404.1133818448804,-2.1041052282450416
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2019,14,332.0792329426656,-1.0961067949148422
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2020,14,868.814636260334,-2.5310595615877096
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2020,14,1171.1647010343597,-5.416330628370032
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2020,14,841.333148615741,-2.311210474332374
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2020,14,1116.0493499859172,-4.826631922794573
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2020,14,1098.7184874034363,-4.647076232444739
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2021,14,530.6530557801015,-2.238287963834267
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2021,14,492.35327301106315,-1.7877112348384636
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2021,14,404.2052255588562,-0.8788753739428203
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2021,14,377.2573034903572,-0.6367013444567791
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2021,14,768.4426714444209,-5.790739534158995
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2022,14,693.1053485161009,-1.9680758487612602
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2022,14,1170.8941708398743,-7.470553358095886
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2022,14,1258.6754177520447,-8.788226164034482
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2022,14,1514.9452339936572,-13.179808347463096
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2022,14,800.1188913980122,-2.955355687657106
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2023,14,1057.3120179269742,-2.8796032412643338
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2023,14,940.3408355041245,-2.0686797597677136
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2023,14,871.8117912548629,-1.6377064014275726
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2023,14,969.8660288528253,-2.264408286847977
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2023,14,825.004890413229,-1.3620768437698958
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,2024,14,469.8823799591549,-1.0145878193115418
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,2024,14,498.2336804483283,-1.2650304713370932
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,2024,14,425.92282978517073,-0.6552733487266644
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,2024,14,411.097924974911,-0.5420499924425515
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,2024,14,399.3870911591559,-0.4554454458151478
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2013,14,410.71876651840256,-0.6689516059468263
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2013,14,435.5052742929965,-0.8764694043819261
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2013,14,777.415912793557,-4.979453617840623
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2013,14,484.7544880794372,-1.3248681456184879
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2013,14,438.47284878140283,-0.9021294155064963
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2014,14,261.3395716593535,-1.190317960397099
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2014,14,331.40057590797005,-2.522113378928954
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2014,14,344.0475279498724,-2.796065503588955
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2014,14,546.8540707684494,-8.590466068772592
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2014,14,598.6287879578394,-10.492433800121912
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2015,14,241.27019881856572,0.3841520158832
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2015,14,209.446951118812,0.5358971390988716
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2015,14,269.64451400127234,0.2307821782468269
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2015,14,265.0287407183301,0.25689171037440117
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2015,14,254.5635941789467,0.3144190393049059
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2016,14,308.93777980867844,0.24338535814653028
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2016,14,275.850344776054,0.3967744038099049
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2016,14,345.12097793158665,0.05577517195022963
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2016,14,260.25585940369336,0.46305014291324587
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2016,14,270.87023357535725,0.4183586636316031
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2017,14,368.8231465544957,-0.9408791160275853
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2017,14,487.95791107100524,-2.3972450665912817
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2017,14,572.5964391970911,-3.677991578659956
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2017,14,309.6951422014905,-0.36845630887557035
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2017,14,529.6766731278603,-3.0029839053626333
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2018,14,703.9484754017353,-6.398573324448619
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2018,14,331.32147853365734,-0.6389489199809348
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2018,14,487.2784753366663,-2.5450363455800398
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2018,14,557.3117138982075,-3.6372721011329654
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2018,14,590.7858692568618,-4.211064336566704
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2019,14,254.27506107915073,-0.22895931588256202
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2019,14,314.35067387138895,-0.8782732039404628
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2019,14,281.6779971937884,-0.5081197230389696
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2019,14,485.53988760799774,-3.4810500873573247
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2019,14,363.9501221075807,-1.517756409591109
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2020,14,862.5745850891702,-2.480519746709553
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2020,14,896.5146064402472,-2.7598067701910907
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2020,14,1082.3078416658864,-4.4796446565683405
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2020,14,1254.4625294057273,-6.3614975734683865
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2020,14,1205.5071148266354,-5.798143723128778
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2021,14,832.2196246072898,-6.964711184779345
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2021,14,672.7177265454327,-4.2042706036730975
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2021,14,674.0242731159058,-4.224505613764262
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2021,14,414.9639969504004,-0.9802269328371811
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2021,14,688.8228446559413,-4.456437822067712
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2022,14,703.3561787028797,-2.056519061296552
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2022,14,1050.6846864738616,-5.820579883081616
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2022,14,1396.7306041278991,-11.053184184686803
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2022,14,1677.34515271053,-16.38286553239997
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2022,14,495.17125606061086,-0.5149117981819038
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2023,14,1055.9773053102658,-2.8698144808081065
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2023,14,817.1523485399806,-1.317325510753983
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2023,14,998.6094943793112,-2.460766975886991
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2023,14,944.4432208210662,-2.0955133649009943
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2023,14,745.7194777061557,-0.9298873066785474
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,2024,14,496.04186703890906,-1.245145808908335
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,2024,14,525.2612296266877,-1.5174367986906305
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,2024,14,434.81869941561183,-0.7251398589677809
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,2024,14,499.1337076797048,-1.2732211275471923
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,2024,14,452.0998509096937,-0.864990448059354
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2013,14,1279.9168049120597,-15.20757844175358
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2013,14,1332.5903837347335,-16.569038706423402
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2013,14,1099.2788040433768,-10.955571963180398
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2013,14,1293.7281912695357,-15.559252687695057
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2013,14,1311.0571649123274,-16.00583285543265
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2014,14,335.9540726486681,-2.619567124244687
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2014,14,388.53282604487845,-3.8411913480191853
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2014,14,172.5235700813034,0.04546097733737409
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2014,14,212.0663270984525,-0.4422489908143561
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2014,14,208.9037934127664,-0.3995533785070511
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2015,14,227.7034663117524,0.4514636103321408
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2015,14,363.49325237455105,-0.39784451500643514
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2015,14,248.34610793777873,0.3474994587030842
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2015,14,208.0917984060736,0.5418833385806715
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2015,14,460.86528294687224,-1.2470573035121713
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2016,14,247.18668007377937,0.5156237636859158
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2016,14,398.46294612269753,-0.2586604401580903
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2016,14,255.4041872433236,0.48288310718414706
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2016,14,302.56204560146915,0.27429252810296323
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2016,14,282.94021133334127,0.36536788374716667
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2017,14,821.9825182662579,-8.640228146693241
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2017,14,585.8460279969627,-3.8969890094334794
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2017,14,823.6290224037854,-8.678887296658134
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2017,14,819.2405402062376,-8.576019467668779
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2017,14,1091.5663644519404,-16.000529158818363
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2018,14,783.0592910019833,-8.15494059539342
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2018,14,607.9697114110212,-4.518615343778036
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2018,14,511.03484143855746,-2.8991258962070674
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2018,14,693.1681416045752,-6.173703540120393
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2018,14,778.9394966897694,-8.058862925233187
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2019,14,325.8430926715107,-1.0181201080394797
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2019,14,273.37283817243576,-0.42049822287428884
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2019,14,321.43673319841156,-0.9639072919962959
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2019,14,291.6952951565031,-0.6172934214989636
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2019,14,418.4253031187586,-2.327866150061946
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2020,14,703.2341521551378,-1.3133998008704975
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2020,14,783.1645206629281,-1.869173396957319
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2020,14,778.2686112612143,-1.8334125703243624
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2020,14,700.5515267737621,-1.2957836255834367
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2020,14,701.5829175655788,-1.302548561611553
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2021,14,490.60938576052666,-1.767998378847067
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2021,14,157.9494962627187,0.7130999545372081
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2021,14,640.9870064597332,-3.7248995354650605
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2021,14,157.6417943302675,0.714216687562774
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2021,14,153.28743266461586,0.7297863849536816
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2022,14,520.2549006139214,-0.6722794552659253
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2022,14,805.7902526461426,-3.0116267063039412
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2022,14,809.8344742398036,-3.0519960723863004
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2022,14,708.7195476246536,-2.103311120016766
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2022,14,820.4382394095304,-3.1588023687614317
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2023,14,1015.5182565065513,-2.5789567231614607
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2023,14,423.8322619424594,0.3765968389013149
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2023,14,816.4933669320571,-1.3135894653291578
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2023,14,733.8437936321296,-0.8689093098015386
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2023,14,1060.971873318859,-2.9065079977554733
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,2024,14,670.1853745106403,-3.098243664111762
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,2024,14,497.7410690223919,-1.2605537434901755
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,2024,14,362.36357900586404,-0.19811075066255146
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,2024,14,391.3028303659375,-0.39712049214946754
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,2024,14,786.3896862382185,-4.642655056946099

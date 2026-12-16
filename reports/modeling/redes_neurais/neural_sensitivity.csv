@@ -1,0 +1,4 @@
+periodo,cenario,configuracao,modelo_rede,semente,n_previsoes,rmse_rede_kg_ha,rmse_ridge_kg_ha,delta_rmse_rede_menos_ridge_kg_ha
+2013-2023,ate_janeiro,clima_ano_municipio,mlp,42,154,665.3672277224402,799.41787242345,-134.0506447010098
+2024,ate_janeiro,clima_ano_municipio,mlp,42,14,337.4224985609323,359.7869282107515,-22.364429649819215
+2013-2024,ate_janeiro,clima_ano_municipio,mlp,42,168,644.4443968471733,772.3991258821287,-127.95472903495545

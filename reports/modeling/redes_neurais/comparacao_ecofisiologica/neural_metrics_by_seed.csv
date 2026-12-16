@@ -1,0 +1,41 @@
+grupo,nome_grupo,cenario,configuracao,modelo,semente,n_previsoes,rmse_kg_ha,r2
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,7,168,671.4712491230019,0.53613177526556
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,42,168,830.8712665671633,0.28975651125783575
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,2026,168,774.5663501335638,0.3827557798884411
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,27182,168,692.3062581820112,0.5068985322212938
+basico,Clima mensal básico,ate_fevereiro,clima_ano_municipio,lstm,31415,168,819.3002957648166,0.309400907092507
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,7,168,619.9060901407519,0.6046410393825041
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,42,168,679.5453812640109,0.5249091017687048
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,2026,168,708.4108422596476,0.4836904249023284
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,27182,168,723.9365598152397,0.46081127803368527
+precipitacao,Precipitação,ate_fevereiro,clima_ano_municipio,lstm,31415,168,631.7389211313531,0.5894036833774109
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,7,168,716.6384136024712,0.4716278141777175
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,42,168,763.2801618809542,0.40061243301098504
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,2026,168,610.025889953639,0.6171432444567486
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,27182,168,521.6901166409108,0.7199955080197153
+deficiencia_hidrica,Deficiência hídrica,ate_fevereiro,clima_ano_municipio,lstm,31415,168,761.5449423414309,0.40333459674094996
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,7,168,659.8295360828042,0.5520770812823448
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,42,168,844.6494863390869,0.2660054675204183
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,2026,168,761.1188557322218,0.4040020820142288
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,27182,168,655.2773689426632,0.5582362065606846
+excesso_hidrico,Excesso hídrico,ate_fevereiro,clima_ano_municipio,lstm,31415,168,789.6552176973696,0.3584732072385066
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,7,168,623.9116806211543,0.5995152225376663
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,42,168,614.2307138159856,0.6118470972993786
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,2026,168,676.3464138702789,0.5293715647504775
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,27182,168,789.4430793861357,0.3588178491201429
+temperatura,Temperatura,ate_fevereiro,clima_ano_municipio,lstm,31415,168,727.105095703837,0.4560810912437361
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,7,168,578.6540545432596,0.655509078465323
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,42,168,673.5182493480935,0.5332992319220893
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,2026,168,638.2000979091071,0.5809618986915839
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,27182,168,721.5693370627918,0.4643317328473965
+radiacao_solar,Radiação solar,ate_fevereiro,clima_ano_municipio,lstm,31415,168,640.882275744402,0.577432295659749
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,7,168,604.1075959205375,0.6245359388872993
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,42,168,589.4919440081632,0.6424839617591924
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,2026,168,725.8359510544595,0.45797822912773334
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,27182,168,764.5658690539228,0.39859145570174837
+coeficiente_fototermico,Coeficiente fototérmico,ate_fevereiro,clima_ano_municipio,lstm,31415,168,604.4449166542131,0.6241165196538792
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,7,168,691.938092948348,0.5074228508827199
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,42,168,627.1764104542924,0.5953130399558797
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,2026,168,637.5928258972067,0.5817589811195385
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,27182,168,632.4440305355868,0.5884866055011042
+todos,Todos os grupos,ate_fevereiro,clima_ano_municipio,lstm,31415,168,761.6436089742112,0.4031799774226209
